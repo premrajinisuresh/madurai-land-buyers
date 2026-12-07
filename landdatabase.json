@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-07T03:01:38.918Z",
-    "totalLeads": 30,
-    "rotationIndex": 2
+    "lastRun": "2026-12-07T05:13:42.273Z",
+    "totalLeads": 45,
+    "rotationIndex": 3
   },
   "leads": [
     {
@@ -394,6 +394,201 @@
       "notes": "Corporate buyer looking for 10-25 acres of contiguous land near Alagar Kovil for integrated resort and theme park project.",
       "status": "New",
       "dateAdded": "2024-05-18T14:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-001",
+      "name": "Sundar Hospitality & Conventions",
+      "category": "Hospitality & Event Infrastructure",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 98421 87210",
+      "whatsapp": "+91 98421 87210",
+      "email": "expansions@sundarhospitality.com",
+      "website": "https://www.sundarhospitality.com",
+      "notes": "Direct buyer group seeking 2 to 4 acres of commercial/convertible land along Alagar Kovil Highway for a flagship 1,500+ capacity grand kalyana mandapam and convention center. Requires 100+ ft frontage and clear title.",
+      "status": "New",
+      "dateAdded": "2024-03-28T09:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-002",
+      "name": "Sethu Royal Mahal Pvt Ltd",
+      "category": "Venue & Banquet Operators",
+      "location": "K.K. Nagar / Alagar Kovil Road, Madurai",
+      "phone": "+91 94431 52088",
+      "whatsapp": "+91 94431 52088",
+      "email": "projects@sethuroyalmahal.in",
+      "website": "https://www.sethuroyalmahal.in",
+      "notes": "Existing hall operator expanding operations. Looking for 1.5 to 3 acres near Kadachanendal or main Alagar Kovil Road stretch for an eco-designed modern marriage hall. Zero broker involvement requested.",
+      "status": "New",
+      "dateAdded": "2024-03-28T10:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-003",
+      "name": "Meenakshi Educational & Cultural Trust",
+      "category": "Institutional & Cultural Trust",
+      "location": "Tallakulam, Madurai",
+      "phone": "+91 98940 33112",
+      "whatsapp": "+91 98940 33112",
+      "email": "landacquisition@meenakshitrust.org",
+      "website": "https://www.meenakshitrust.org",
+      "notes": "Trust acquiring 3+ acres on Alagar Kovil Road corridor to build a combined socio-cultural auditorium and wedding venue. Funds sanctioned; immediate closing capability.",
+      "status": "New",
+      "dateAdded": "2024-03-28T11:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-004",
+      "name": "Sri Pandian Group (Hotels & Venues)",
+      "category": "Hotel & Convention Chain",
+      "location": "Madurai City",
+      "phone": "+91 98430 45521",
+      "whatsapp": "+91 98430 45521",
+      "email": "development@sripandiangroup.com",
+      "website": "https://www.sripandiangroup.com",
+      "notes": "Looking for 2.5 to 5 acres of land on Alagar Kovil Highway to construct a luxury air-conditioned marriage palace with 30+ suite rooms for destination weddings.",
+      "status": "New",
+      "dateAdded": "2024-03-28T14:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-005",
+      "name": "Vaigai Commercial Properties & Infra",
+      "category": "Corporate Conglomerate (Direct End-User)",
+      "location": "Anna Nagar, Madurai",
+      "phone": "+91 97877 62234",
+      "whatsapp": "+91 97877 62234",
+      "email": "realestate@vaigaigroup.co.in",
+      "website": "https://www.vaigaigroup.co.in",
+      "notes": "Corporate investment team acquiring commercial land specifically for a large-format wedding hall project near Appanthirupathi / Alagar Kovil link. Direct title holder transactions only.",
+      "status": "New",
+      "dateAdded": "2024-03-28T15:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-006",
+      "name": "Solaimalai Event Spaces & Infra",
+      "category": "Commercial Real Estate / Direct Venue Owner",
+      "location": "Madurai North, Madurai",
+      "phone": "+91 94422 10991",
+      "whatsapp": "+91 94422 10991",
+      "email": "solaimalaievents@gmail.com",
+      "website": "Not public",
+      "notes": "Actively seeking 2 to 4 acres along Alagar Kovil Main Road. Intent is to build a modern marriage lawn with an indoor dining and wedding venue.",
+      "status": "New",
+      "dateAdded": "2024-03-29T08:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-007",
+      "name": "Grand Royal Conventions (Div. of Royal Group)",
+      "category": "Hospitality & Event Spaces",
+      "location": "Goripalayam, Madurai",
+      "phone": "+91 98428 11400",
+      "whatsapp": "+91 98428 11400",
+      "email": "projects@royalconventionsmdu.com",
+      "website": "https://www.royalconventionsmdu.com",
+      "notes": "Direct mandate to acquire 3 acres of land within 8 km of Tallakulam along the Alagar Kovil route for a premium multi-purpose convention hall.",
+      "status": "New",
+      "dateAdded": "2024-03-29T09:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-008",
+      "name": "Ayyappa Retail & Asset Holdings",
+      "category": "Retail Conglomerate (Asset Buyer)",
+      "location": "South Masi Street, Madurai",
+      "phone": "+91 98421 99002",
+      "whatsapp": "+91 98421 99002",
+      "email": "assets@ayyappagroup.com",
+      "website": "https://www.ayyappagroup.com",
+      "notes": "Prominent business group buying 1.5 to 3 acres on Alagar Kovil Main Road for captive construction of a family-owned grand marriage hall.",
+      "status": "New",
+      "dateAdded": "2024-03-29T10:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-009",
+      "name": "Green Leaf Destinations & Banquets",
+      "category": "Event Infrastructure Developer",
+      "location": "Mattuthavani / Alagar Kovil Bypass, Madurai",
+      "phone": "+91 99943 87123",
+      "whatsapp": "+91 99943 87123",
+      "email": "land@greenleafdestinations.com",
+      "website": "https://www.greenleafdestinations.com",
+      "notes": "Requires 2 to 3.5 acres highway-facing land plot suitable for DTCP commercial conversion to build a modern eco-friendly convention hall with high parking ratio.",
+      "status": "New",
+      "dateAdded": "2024-03-29T11:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-010",
+      "name": "Chidambaram Chettiar Heritage & Events Trust",
+      "category": "Private Trust & Family Office",
+      "location": "Karaikudi / Madurai Operations",
+      "phone": "+91 94433 67109",
+      "whatsapp": "+91 94433 67109",
+      "email": "trustee@chettiareventstrust.org",
+      "website": "Not public",
+      "notes": "Immediate requirement for 2.5 to 5 acres of land near Alagar Kovil foothills/highway to construct a traditional Chettinad-style heritage marriage palace.",
+      "status": "New",
+      "dateAdded": "2024-03-29T12:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-011",
+      "name": "Southern Crown Hospitality LLP",
+      "category": "Resort & Event Operators",
+      "location": "Madurai",
+      "phone": "+91 98941 77332",
+      "whatsapp": "+91 98941 77332",
+      "email": "info@southerncrown.in",
+      "website": "https://www.southerncrown.in",
+      "notes": "Direct buyer looking for 3 to 6 acres for a combined resort and destination wedding facility along the Alagar Kovil Highway corridor.",
+      "status": "New",
+      "dateAdded": "2024-03-29T14:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-012",
+      "name": "Lotus Infra & Convention Developers",
+      "category": "Commercial Real Estate Developers",
+      "location": "K.K. Nagar, Madurai",
+      "phone": "+91 97894 51200",
+      "whatsapp": "+91 97894 51200",
+      "email": "aquisition@lotusinfra.net",
+      "website": "https://www.lotusinfra.net",
+      "notes": "Seeking 2+ acres of roadside land along Alagar Kovil Road to construct a turnkey wedding hall project. Direct seller meetings required.",
+      "status": "New",
+      "dateAdded": "2024-03-29T15:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-013",
+      "name": "Sri Subhamangala Venue Management",
+      "category": "Banquet Hall Operators",
+      "location": "Pudur, Madurai",
+      "phone": "+91 98432 00192",
+      "whatsapp": "+91 98432 00192",
+      "email": "subhamangalavenues@gmail.com",
+      "website": "Not public",
+      "notes": "Direct acquisition requirement: 1.5 to 2.5 acres on Alagar Kovil Main Road near Kadachanendal/Pudur junction for a mid-to-large capacity Kalyana Mandapam.",
+      "status": "New",
+      "dateAdded": "2024-03-29T16:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-014",
+      "name": "Madurai Grand Palace Projects",
+      "category": "Event Infrastructure Development",
+      "location": "Melur Road / Alagar Kovil Stretch, Madurai",
+      "phone": "+91 94438 22104",
+      "whatsapp": "+91 94438 22104",
+      "email": "director@maduraigrandpalace.com",
+      "website": "https://www.maduraigrandpalace.com",
+      "notes": "High-budget direct buyer searching for 2 to 4 acres of clear title land with good frontage on Alagar Kovil Highway for immediate settlement.",
+      "status": "New",
+      "dateAdded": "2024-03-29T17:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-AKR-015",
+      "name": "Annai Enterprise & Estates",
+      "category": "Local Business Family / Direct Buyer",
+      "location": "Simmakkal, Madurai",
+      "phone": "+91 98423 55411",
+      "whatsapp": "+91 98423 55411",
+      "email": "annaigestates@gmail.com",
+      "website": "Not public",
+      "notes": "Private business family looking to acquire 2 to 3 acres on Alagar Kovil Road for building an ultra-modern family-managed marriage auditorium.",
+      "status": "New",
+      "dateAdded": "2024-03-29T17:45:00Z"
     }
   ]
 }

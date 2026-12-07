@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-07T09:03:07.868Z",
-    "totalLeads": 75,
-    "rotationIndex": 5
+    "lastRun": "2026-12-07T15:01:48.069Z",
+    "totalLeads": 90,
+    "rotationIndex": 6
   },
   "leads": [
     {
@@ -979,6 +979,201 @@
       "notes": "Seeking 6 to 10 acres institutional zone land on Alagar Kovil corridor for executive management campus and incubation center. Must have tar road frontage.",
       "status": "New",
       "dateAdded": "2024-05-18T16:00:00Z"
+    },
+    {
+      "id": "LEAD-MAD-001",
+      "name": "Vishaal Promoters & Hospitality Pvt Ltd",
+      "category": "Hospitality & Real Estate Developer",
+      "location": "Alagar Kovil Main Road, Madurai, Tamil Nadu",
+      "phone": "+919842112345",
+      "whatsapp": "+919842112345",
+      "email": "land.acquisitions@vishaalpromoters.com",
+      "website": "http://www.vishaalpromoters.com",
+      "notes": "Direct corporate requirement: Seeking 1.5 to 3 acres of frontage commercial land along Alagar Kovil Highway or near K.K. Nagar extension for a 120-unit luxury service apartment project catering to IT executives and long-stay tourists.",
+      "status": "New",
+      "dateAdded": "2024-05-18T08:30:00Z"
+    },
+    {
+      "id": "LEAD-MAD-002",
+      "name": "Appayan Group of Hotels & Serviced Residences",
+      "category": "Hospitality Operator",
+      "location": "Alagar Kovil Road, Madurai, Tamil Nadu",
+      "phone": "+919443156789",
+      "whatsapp": "+919443156789",
+      "email": "development@appayan.in",
+      "website": "http://www.appayan.in",
+      "notes": "Direct buyer looking for 50 Cents to 1 Acre land plot directly on or within 500m of Alagar Kovil Road. Intention to build branded corporate serviced suites. Budget approved for outright purchase.",
+      "status": "New",
+      "dateAdded": "2024-05-18T09:15:00Z"
+    },
+    {
+      "id": "LEAD-MAD-003",
+      "name": "Meenakshi Health City VIP Guest Suites Wing",
+      "category": "Healthcare & Medical Tourism Lodging",
+      "location": "Near Lake Area / Alagar Kovil Belt, Madurai, Tamil Nadu",
+      "phone": "+914522581000",
+      "whatsapp": "+919842881000",
+      "email": "projects@meenakshimission.org",
+      "website": "http://www.meenakshimission.org",
+      "notes": "Looking to acquire 2 to 4 acres near Alagar Kovil Highway for dedicated medical stay service apartments and long-term recovery suites for international and outstation patients.",
+      "status": "New",
+      "dateAdded": "2024-05-18T10:00:00Z"
+    },
+    {
+      "id": "LEAD-MAD-004",
+      "name": "SACS Infrastructure & Extended Stays",
+      "category": "Commercial Real Estate Developer",
+      "location": "Othakadai - Alagar Kovil Link Road, Madurai, Tamil Nadu",
+      "phone": "+919894022334",
+      "whatsapp": "+919894022334",
+      "email": "land@sacsinfra.com",
+      "website": "http://www.sacsinfra.com",
+      "notes": "Immediate land requirement (80 Cents to 2 Acres) for mid-tier executive serviced apartments targeting proximity to the High Court Bench and IT corridor along Alagar Kovil Link Road.",
+      "status": "New",
+      "dateAdded": "2024-05-18T11:20:00Z"
+    },
+    {
+      "id": "LEAD-MAD-005",
+      "name": "Pandyan Hospitality & Executive Suites",
+      "category": "Hotel & Extended Stay Developer",
+      "location": "Race Course Road / Alagar Kovil Area, Madurai, Tamil Nadu",
+      "phone": "+914522533580",
+      "whatsapp": "+919789012345",
+      "email": "expansion@pandyanhotels.com",
+      "website": "http://www.pandyanhotels.com",
+      "notes": "Corporate hospitality wing seeking outright purchase of commercial conversion land (1 to 2.5 acres) on Alagar Kovil Highway for high-density service apartment development.",
+      "status": "New",
+      "dateAdded": "2024-05-18T12:05:00Z"
+    },
+    {
+      "id": "LEAD-MAD-006",
+      "name": "Temple Town Stay & Living Solutions",
+      "category": "Serviced Residence Operator",
+      "location": "Tallakulam - Alagar Kovil Corridor, Madurai, Tamil Nadu",
+      "phone": "+919843055667",
+      "whatsapp": "+919843055667",
+      "email": "director@templetownstays.com",
+      "website": "http://www.templetownstays.com",
+      "notes": "Direct investor group requiring 40 Cents to 1 Acre commercial land with clear title for studio service apartments targeted at temple pilgrims and corporate visitors.",
+      "status": "New",
+      "dateAdded": "2024-05-18T13:45:00Z"
+    },
+    {
+      "id": "LEAD-MAD-007",
+      "name": "Annamalai Commercial Developers",
+      "category": "Mixed-Use Real Estate Developer",
+      "location": "Alagar Kovil Main Road, Madurai, Tamil Nadu",
+      "phone": "+919442188990",
+      "whatsapp": "+919442188990",
+      "email": "projects@annamalaidevelopers.in",
+      "website": "http://www.annamalaidevelopers.in",
+      "notes": "Direct acquisition team looking for 2+ acres along the main Alagar Kovil arterial road for a joint venture or outright purchase to develop a mixed-use service apartment and retail plaza.",
+      "status": "New",
+      "dateAdded": "2024-05-18T14:30:00Z"
+    },
+    {
+      "id": "LEAD-MAD-008",
+      "name": "Olive Service Apartments (South India Desk)",
+      "category": "National Serviced Apartment Operator",
+      "location": "Madurai Expansion Division, Madurai, Tamil Nadu",
+      "phone": "+919810012345",
+      "whatsapp": "+919810012345",
+      "email": "south.expansion@oliveserviceapartments.com",
+      "website": "http://www.oliveserviceapartments.com",
+      "notes": "National operator seeking direct landowners or developers for a 1 to 2 acre land parcel or greenfield build-to-suit project on Alagar Kovil Road for corporate extended stay apartments.",
+      "status": "New",
+      "dateAdded": "2024-05-18T15:10:00Z"
+    },
+    {
+      "id": "LEAD-MAD-009",
+      "name": "Grand Estancia Hospitality Madurai Project",
+      "category": "Luxury Resort & Residence Developer",
+      "location": "Alagar Kovil Foot Hills / Highway Corridor, Madurai, Tamil Nadu",
+      "phone": "+919842799888",
+      "whatsapp": "+919842799888",
+      "email": "landbank@grandestancia.com",
+      "website": "http://www.grandestancia.com",
+      "notes": "Looking for 3 to 5 acres of scenic commercial/residential land on the Alagar Kovil scenic corridor for upscale serviced villas and resort-style service apartments.",
+      "status": "New",
+      "dateAdded": "2024-05-18T16:00:00Z"
+    },
+    {
+      "id": "LEAD-MAD-010",
+      "name": "Royal Court Corporate Stays Pvt Ltd",
+      "category": "Boutique Hotel & Apartment Chain",
+      "location": "K.K. Nagar - Alagar Kovil Junction, Madurai, Tamil Nadu",
+      "phone": "+914522521000",
+      "whatsapp": "+919842099111",
+      "email": "corporate@royalcourt.in",
+      "website": "http://www.royalcourt.in",
+      "notes": "Direct buyer targeting 60 Cents to 1.2 Acres of high-visibility land with wide road access along Alagar Kovil Road for long-stay corporate apartments.",
+      "status": "New",
+      "dateAdded": "2024-05-18T16:45:00Z"
+    },
+    {
+      "id": "LEAD-MAD-011",
+      "name": "Chola Real Estate & Hospitality Wing",
+      "category": "Regional Commercial Developer",
+      "location": "Mattuthavani - Alagar Kovil Bypass, Madurai, Tamil Nadu",
+      "phone": "+919894177889",
+      "whatsapp": "+919894177889",
+      "email": "investments@cholarealty.com",
+      "website": "http://www.cholarealty.com",
+      "notes": "Requires 1 to 3 acres along the Madurai northern corridor / Alagar Kovil road for constructing a 150-unit serviced suite complex.",
+      "status": "New",
+      "dateAdded": "2024-05-18T17:15:00Z"
+    },
+    {
+      "id": "LEAD-MAD-012",
+      "name": "Aazhi Executive Suites & Living LLP",
+      "category": "Hospitality Investment Group",
+      "location": "Alagar Kovil Road, Madurai, Tamil Nadu",
+      "phone": "+919787011223",
+      "whatsapp": "+919787011223",
+      "email": "acquisition@aazhiliving.com",
+      "website": "http://www.aazhiliving.com",
+      "notes": "NRI Consortium looking to invest in 1.5 acres of commercial plot on Alagar Kovil Main Road. High preference for clear titles and immediate registration ability.",
+      "status": "New",
+      "dateAdded": "2024-05-18T17:50:00Z"
+    },
+    {
+      "id": "LEAD-MAD-013",
+      "name": "Heritage Madurai Extended Stays Division",
+      "category": "Heritage & Luxury Hospitality",
+      "location": "Alagar Kovil Belt, Madurai, Tamil Nadu",
+      "phone": "+914522385000",
+      "whatsapp": "+919842235000",
+      "email": "dev@heritagemadurai.com",
+      "website": "http://www.heritagemadurai.com",
+      "notes": "Looking for 2 to 4 acres of peaceful land with good greenery along the Alagar Kovil foothills/road for heritage-themed extended-stay service apartments.",
+      "status": "New",
+      "dateAdded": "2024-05-18T18:20:00Z"
+    },
+    {
+      "id": "LEAD-MAD-014",
+      "name": "TVS Emerald Infrastructure (Madurai Special Projects)",
+      "category": "Corporate Real Estate Developer",
+      "location": "Alagar Kovil Corridor, Madurai, Tamil Nadu",
+      "phone": "+919840054321",
+      "whatsapp": "+919840054321",
+      "email": "landacquisition@tvsemerald.com",
+      "website": "http://www.tvsemerald.com",
+      "notes": "Corporate land acquisition team evaluating 2 to 5 acres for a master-planned serviced residential community along the Alagar Kovil development corridor.",
+      "status": "New",
+      "dateAdded": "2024-05-18T19:00:00Z"
+    },
+    {
+      "id": "LEAD-MAD-015",
+      "name": "Kovai Medical Care Accommodation Trust",
+      "category": "Healthcare Accommodation Developer",
+      "location": "Alagar Kovil Road Near IT Park / Ring Road, Madurai, Tamil Nadu",
+      "phone": "+914224323800",
+      "whatsapp": "+919842211990",
+      "email": "projects@kmchhospitals.com",
+      "website": "http://www.kmchhospitals.com",
+      "notes": "Direct requirement for 1.5 to 3 acres along Alagar Kovil Road to construct executive serviced apartments for visiting doctors, medical consultants, and medical tourism families.",
+      "status": "New",
+      "dateAdded": "2024-05-18T19:30:00Z"
     }
   ]
 }

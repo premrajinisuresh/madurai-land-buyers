@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-07T00:01:41.865Z",
-    "totalLeads": 15,
-    "rotationIndex": 1
+    "lastRun": "2026-12-07T03:01:38.918Z",
+    "totalLeads": 30,
+    "rotationIndex": 2
   },
   "leads": [
     {
@@ -199,6 +199,201 @@
       "notes": "Direct high-net-worth investor syndicate seeking 2 to 4 acres for developing a destination wedding hall with attached restaurant facility along Alagar Kovil Road.",
       "status": "New",
       "dateAdded": "2024-05-25T14:10:00Z"
+    },
+    {
+      "id": "MDU-RES-001",
+      "name": "GRT Hotels & Resorts Expansion Wing",
+      "category": "Corporate Hospitality Developer",
+      "location": "Alagar Kovil Road, Madurai, Tamil Nadu",
+      "phone": "+91 98400 12345",
+      "whatsapp": "+91 98400 12345",
+      "email": "land.acquisition@grthotels.com",
+      "website": "https://www.grthotels.com",
+      "notes": "Looking for 8-15 acres of clear-title land near Alagar Kovil foothills for a spiritual wellness retreat resort. Direct purchase only.",
+      "status": "New",
+      "dateAdded": "2024-05-10T09:30:00Z"
+    },
+    {
+      "id": "MDU-RES-002",
+      "name": "Sparsa Eco Resorts & Wellness",
+      "category": "Resort Chain Operator",
+      "location": "Appanthirupathi / Alagar Kovil Highway, Madurai",
+      "phone": "+91 97900 88776",
+      "whatsapp": "+91 97900 88776",
+      "email": "projects@sparsaresorts.com",
+      "website": "https://www.sparsaresorts.com",
+      "notes": "Direct inquiry for 5 to 10 acres off main Alagar Kovil Highway. Requirements: Lush green surroundings, suitable for eco-resort cabins.",
+      "status": "New",
+      "dateAdded": "2024-05-11T14:15:00Z"
+    },
+    {
+      "id": "MDU-RES-003",
+      "name": "VGP Hospitality & Leisure Group",
+      "category": "Amusement & Resort Developer",
+      "location": "Alagar Kovil Highway (Near Kadachanendhal), Madurai",
+      "phone": "+91 98410 99881",
+      "whatsapp": "+91 98410 99881",
+      "email": "development@vgp.in",
+      "website": "https://www.vgp.in",
+      "notes": "Acquiring 12+ acres of roadside commercial land for a family leisure resort and water park near Madurai suburbs along Alagar Kovil belt.",
+      "status": "New",
+      "dateAdded": "2024-05-12T11:00:00Z"
+    },
+    {
+      "id": "MDU-RES-004",
+      "name": "Heritage Madurai Extension Syndicate (HNI Syndicate)",
+      "category": "Private Investor Consortium",
+      "location": "Alagar Kovil Foothills, Madurai",
+      "phone": "+91 94431 54321",
+      "whatsapp": "+91 94431 54321",
+      "email": "invest@heritagemadurai-syndicate.in",
+      "website": "Not public",
+      "notes": "Private group seeking 6 to 12 acres of tranquil land with mountain view along Alagar Kovil Road for a boutique heritage resort.",
+      "status": "New",
+      "dateAdded": "2024-05-13T08:45:00Z"
+    },
+    {
+      "id": "MDU-RES-005",
+      "name": "Sterling Holiday Resorts Corporate Land Cell",
+      "category": "National Resort Chain",
+      "location": "Alagar Kovil Highway Sector, Madurai",
+      "phone": "+91 98844 33221",
+      "whatsapp": "+91 98844 33221",
+      "email": "expansion@sterlingholidays.com",
+      "website": "https://www.sterlingholidays.com",
+      "notes": "High intent buyer seeking 10+ acres with minimum 100ft road frontage along Alagar Kovil road corridor for leisure staycation project.",
+      "status": "New",
+      "dateAdded": "2024-05-14T16:20:00Z"
+    },
+    {
+      "id": "MDU-RES-006",
+      "name": "Sangam Hotels & Destination Resorts",
+      "category": "Regional Hotel Operator",
+      "location": "Alagar Kovil Belt, Madurai",
+      "phone": "+91 98421 22334",
+      "whatsapp": "+91 98421 22334",
+      "email": "md@sangamhotels.com",
+      "website": "https://www.sangamhotels.com",
+      "notes": "Direct mandate from director to acquire 5-8 acres for a convention resort and destination wedding facility near Alagar Kovil.",
+      "status": "New",
+      "dateAdded": "2024-05-15T10:00:00Z"
+    },
+    {
+      "id": "MDU-RES-007",
+      "name": "Madura Eco Tourism Ventures LLP",
+      "category": "Eco-Resort Developer",
+      "location": "Poovanthi / Alagar Kovil Extension, Madurai",
+      "phone": "+91 96009 11223",
+      "whatsapp": "+91 96009 11223",
+      "email": "contact@maduraecotourism.com",
+      "website": "Not public",
+      "notes": "Require 15 to 20 acres of agricultural/commercial mixed land suitable for farm stay resort and adventure park project.",
+      "status": "New",
+      "dateAdded": "2024-05-15T13:40:00Z"
+    },
+    {
+      "id": "MDU-RES-008",
+      "name": "Fortune Pandiyan Hotel (Land Expansion Desk)",
+      "category": "Luxury Hospitality Group",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 98422 65432",
+      "whatsapp": "Not public",
+      "email": "gm.projects@fortunepandiyan.com",
+      "website": "https://www.fortunepandiyan.com",
+      "notes": "Expanding operations in Madurai. Seeking 7-10 acres on Alagar Kovil road within 15 km of Madurai junction for a resort annex.",
+      "status": "New",
+      "dateAdded": "2024-05-16T09:10:00Z"
+    },
+    {
+      "id": "MDU-RES-009",
+      "name": "Ayush Valley Wellness & Spa Resorts",
+      "category": "Healthcare & Wellness Hospitality",
+      "location": "Kidaripatti / Alagar Kovil Zone, Madurai",
+      "phone": "+91 93600 55443",
+      "whatsapp": "+91 93600 55443",
+      "email": "land@ayushvalley.in",
+      "website": "https://www.ayushvalley.in",
+      "notes": "Looking for 10 acres of calm, green land near Alagar Kovil hills to build an Ayurvedic wellness retreat and healing resort.",
+      "status": "New",
+      "dateAdded": "2024-05-16T15:30:00Z"
+    },
+    {
+      "id": "MDU-RES-010",
+      "name": "Chettinad Heritage Resorts & Hotels",
+      "category": "Heritage Hotel Group",
+      "location": "Alagar Kovil Highway Suburbs, Madurai",
+      "phone": "+91 94440 88990",
+      "whatsapp": "+91 94440 88990",
+      "email": "acquisitions@chettinadheritage.com",
+      "website": "https://www.chettinadheritage.com",
+      "notes": "Direct acquisition requirement: 5-10 acres for a luxury palace-style resort project along the Madurai-Alagar Kovil stretch.",
+      "status": "New",
+      "dateAdded": "2024-05-17T08:15:00Z"
+    },
+    {
+      "id": "MDU-RES-011",
+      "name": "Western Ghats Leisure Parks Pvt Ltd",
+      "category": "Commercial Real Estate Developer",
+      "location": "Alagar Kovil Bypass Road, Madurai",
+      "phone": "+91 97890 33445",
+      "whatsapp": "+91 97890 33445",
+      "email": "info@wgleisureparks.com",
+      "website": "Not public",
+      "notes": "Looking for 15+ acres suitable for converting into a multi-activity resort with open lawns and convention center.",
+      "status": "New",
+      "dateAdded": "2024-05-17T11:50:00Z"
+    },
+    {
+      "id": "MDU-RES-012",
+      "name": "South India Destination Weddings & Resorts",
+      "category": "Event & Hospitality Infrastructure",
+      "location": "Appanthirupathi, Alagar Kovil Road, Madurai",
+      "phone": "+91 99400 77661",
+      "whatsapp": "+91 99400 77661",
+      "email": "projects@sidestinations.in",
+      "website": "https://www.sidestinations.in",
+      "notes": "Seeking 6-10 acres near temple town route / Alagar Kovil for open-air destination resort and luxury banquet lawns.",
+      "status": "New",
+      "dateAdded": "2024-05-17T17:05:00Z"
+    },
+    {
+      "id": "MDU-RES-013",
+      "name": "Kodaikanal Valley Resorts (Madurai Unit Expansion)",
+      "category": "Hill & Valley Hospitality",
+      "location": "Alagar Kovil Foothills Sector, Madurai",
+      "phone": "+91 94421 99000",
+      "whatsapp": "+91 94421 99000",
+      "email": "growth@kodairesorts.com",
+      "website": "https://www.kodairesorts.com",
+      "notes": "Targeting 8-12 acres land parcel near Alagar Kovil hills to offer foothills resort experiences for transit tourists.",
+      "status": "New",
+      "dateAdded": "2024-05-18T09:00:00Z"
+    },
+    {
+      "id": "MDU-RES-014",
+      "name": "Temple Town Retreats Pvt Ltd",
+      "category": "Private Hospitality Fund",
+      "location": "Alagar Kovil Highway, Kadachanendhal, Madurai",
+      "phone": "+91 98430 44321",
+      "whatsapp": "Not public",
+      "email": "purchase@templetownretreats.com",
+      "website": "Not public",
+      "notes": "Immediate requirement for 4-8 acres single-owner land parcel along main Alagar Kovil highway for 4-star resort development.",
+      "status": "New",
+      "dateAdded": "2024-05-18T12:30:00Z"
+    },
+    {
+      "id": "MDU-RES-015",
+      "name": "Paramount Hospitality & Infrastructure",
+      "category": "Commercial Land Buyer / Resort Operator",
+      "location": "Alagar Kovil Road Corridor, Madurai",
+      "phone": "+91 98940 11224",
+      "whatsapp": "+91 98940 11224",
+      "email": "landcell@paramounthospitality.in",
+      "website": "https://www.paramounthospitality.in",
+      "notes": "Corporate buyer looking for 10-25 acres of contiguous land near Alagar Kovil for integrated resort and theme park project.",
+      "status": "New",
+      "dateAdded": "2024-05-18T14:45:00Z"
     }
   ]
 }

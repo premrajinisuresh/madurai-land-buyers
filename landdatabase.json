@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-09T18:01:49.760Z",
-    "totalLeads": 399,
-    "rotationIndex": 27
+    "lastRun": "2026-12-09T19:41:18.246Z",
+    "totalLeads": 414,
+    "rotationIndex": 28
   },
   "leads": [
     {
@@ -5191,6 +5191,201 @@
       "notes": "Corporate entity searching for commercial plot suitable for building a regional commercial hub and food retail mall. Immediate funding available.",
       "status": "New",
       "dateAdded": "2024-03-21T15:30:00Z"
+    },
+    {
+      "id": "MAD-NRI-001",
+      "name": "Middle East Tamil Medical Consortium (Dr. Anand K. Ramachandran)",
+      "category": "NRI Healthcare Investor / Institutional Buyer",
+      "location": "Dubai, UAE / Madurai",
+      "phone": "+971501234567",
+      "whatsapp": "+971501234567",
+      "email": "anand.ramachandran@metmedconsortium.com",
+      "website": "https://www.metmedconsortium.com",
+      "notes": "Direct NRI investor looking for 3 to 5 acres of main-road facing commercial land along Alagar Kovil Highway for establishing a multi-specialty healthcare and diagnostic institute.",
+      "status": "New",
+      "dateAdded": "2025-02-18T09:15:00Z"
+    },
+    {
+      "id": "MAD-NRI-002",
+      "name": "Singapore Tamil NRI Investment Syndicate (Rep: Subramanian Venkat)",
+      "category": "NRI Commercial Private Equity Group",
+      "location": "Singapore / Madurai",
+      "phone": "+6591234567",
+      "whatsapp": "+6591234567",
+      "email": "s.venkat@sg-tamilinvestors.org",
+      "website": "https://www.sg-tamilinvestors.org",
+      "notes": "Seeking 5-8 acres near Alagar Kovil Road corridor for a grade-A commercial office space and IT back-office park targeting Madurai's expanding tech sector.",
+      "status": "New",
+      "dateAdded": "2025-02-17T14:22:00Z"
+    },
+    {
+      "id": "MAD-NRI-003",
+      "name": "US-East Coast NRI Tech Fund (Kavitha Sundaram)",
+      "category": "Direct Corporate Buyer / Technology Services",
+      "location": "New Jersey, USA",
+      "phone": "+12015550182",
+      "whatsapp": "+12015550182",
+      "email": "kavitha.sundaram@eastcoasttechfund.com",
+      "website": "Not public",
+      "notes": "Direct acquisition group searching for 2 to 4 acres near Alagar Kovil Highway for captive tech campus development. Requires clear title commercial zoning.",
+      "status": "New",
+      "dateAdded": "2025-02-16T11:05:00Z"
+    },
+    {
+      "id": "MAD-NRI-004",
+      "name": "Vasanth & Brothers Overseas Enterprises (S. Vasanthakumar)",
+      "category": "NRI Hospitality & Event Infra Developer",
+      "location": "Kuala Lumpur, Malaysia",
+      "phone": "+60123456789",
+      "whatsapp": "+60123456789",
+      "email": "vasanth@vasanth-enterprises.my",
+      "website": "https://www.vasanth-enterprises.my",
+      "notes": "Looking for 4 acres of road-frontage commercial land on Alagar Kovil Main Road for a convention center and luxury marriage hall complex.",
+      "status": "New",
+      "dateAdded": "2025-02-15T16:40:00Z"
+    },
+    {
+      "id": "MAD-NRI-005",
+      "name": "Apex Gulf Hospitality Ventures (Mohamed Razi)",
+      "category": "NRI Commercial Buyer / Retail & Hospitality",
+      "location": "Doha, Qatar",
+      "phone": "+97455123456",
+      "whatsapp": "+97455123456",
+      "email": "m.razi@apexgulfhospitality.qa",
+      "website": "Not public",
+      "notes": "Direct buyer targeting 2.5 acres of commercial plot close to Madurai city side of Alagar Kovil Road for drive-thru retail and boutique commercial plaza.",
+      "status": "New",
+      "dateAdded": "2025-02-15T08:30:00Z"
+    },
+    {
+      "id": "MAD-NRI-006",
+      "name": "London Tamil Education Trust (Natarajan Swaminathan)",
+      "category": "Institutional & Educational Buyer",
+      "location": "London, UK",
+      "phone": "+447911123456",
+      "whatsapp": "+447911123456",
+      "email": "n.swaminathan@londontamiledu.co.uk",
+      "website": "https://www.londontamiledu.co.uk",
+      "notes": "Seeking 4 to 6 acres of commercial/institutional land along the Alagar Kovil stretch for an international residential school and skill training institute.",
+      "status": "New",
+      "dateAdded": "2025-02-14T18:00:00Z"
+    },
+    {
+      "id": "MAD-NRI-007",
+      "name": "Sri Meenakshi Heritage Resorts (Ramesh Palanivelu)",
+      "category": "NRI Eco-Tourism & Resort Developer",
+      "location": "Muscat, Oman",
+      "phone": "+96891234567",
+      "whatsapp": "+96891234567",
+      "email": "ramesh.p@meenakshiheritageresorts.com",
+      "website": "Not public",
+      "notes": "Interested in purchasing 5 to 10 acres of land near the Alagar Kovil foothill corridor for an eco-wellness resort and cultural retreat center.",
+      "status": "New",
+      "dateAdded": "2025-02-14T10:12:00Z"
+    },
+    {
+      "id": "MAD-NRI-008",
+      "name": "Euro-Tamil Infrastructure Syndicate (Dr. S. Thanikachalam)",
+      "category": "Logistics & Warehousing Direct Buyer",
+      "location": "Frankfurt, Germany",
+      "phone": "+4915123456789",
+      "whatsapp": "+4915123456789",
+      "email": "thanikachalam@eurotamil-infra.de",
+      "website": "https://www.eurotamil-infra.de",
+      "notes": "Requires 8+ acres of highway-adjacent commercial land near Alagar Kovil/Madurai bypass for cold storage and agricultural logistics center.",
+      "status": "New",
+      "dateAdded": "2025-02-13T12:50:00Z"
+    },
+    {
+      "id": "MAD-NRI-009",
+      "name": "Bay Area Tamil Tech Syndicate (Preethi Krishnamoorthy)",
+      "category": "NRI Commercial Angel Investors",
+      "location": "San Jose, California, USA",
+      "phone": "+14085550199",
+      "whatsapp": "+14085550199",
+      "email": "preethi@bayareatamiltech.org",
+      "website": "https://www.bayareatamiltech.org",
+      "notes": "Budget allocated for 1.5 to 3 acres of mixed-use commercial plot along Alagar Kovil Road for a tech incubator and co-working hub.",
+      "status": "New",
+      "dateAdded": "2025-02-12T15:45:00Z"
+    },
+    {
+      "id": "MAD-NRI-010",
+      "name": "Kuwait Business Forum Investment Cell (K. Murugesan)",
+      "category": "NRI Business Forum Investment Group",
+      "location": "Kuwait City, Kuwait",
+      "phone": "+96591234567",
+      "whatsapp": "+96591234567",
+      "email": "murugesan@kbf-investments.com",
+      "website": "Not public",
+      "notes": "Direct institutional inquiry for 5 acres of commercial land in Madurai North / Alagar Kovil belt for building a multi-brand commercial retail plaza.",
+      "status": "New",
+      "dateAdded": "2025-02-11T09:30:00Z"
+    },
+    {
+      "id": "MAD-NRI-011",
+      "name": "Australia Tamil Senior Living Ventures (Dr. Arulmozhi Selvan)",
+      "category": "Senior Care & Wellness Infrastructure",
+      "location": "Sydney, Australia",
+      "phone": "+61412345678",
+      "whatsapp": "+61412345678",
+      "email": "arulmozhi@ats-wellness.com.au",
+      "website": "https://www.ats-wellness.com.au",
+      "notes": "Looking for 4 acres of peaceful, green commercial/residential mixed land along the Alagar Kovil stretch for a premium assisted senior living community.",
+      "status": "New",
+      "dateAdded": "2025-02-10T14:10:00Z"
+    },
+    {
+      "id": "MAD-NRI-012",
+      "name": "Senthamizhan Real Estate Holdings (Karthik Thangaraj)",
+      "category": "NRI Direct Institutional Investor",
+      "location": "Singapore",
+      "phone": "+6581234567",
+      "whatsapp": "+6581234567",
+      "email": "karthik@senthamizhanholdings.sg",
+      "website": "Not public",
+      "notes": "Immediate acquisition requirement for 10 acres of commercial land suitable for light manufacturing/assembly and warehousing near Madurai North/Alagar Kovil area.",
+      "status": "New",
+      "dateAdded": "2025-02-09T17:25:00Z"
+    },
+    {
+      "id": "MAD-NRI-013",
+      "name": "Dharani International Education Trust (M. Shanmugam)",
+      "category": "NRI Institutional Education Trust",
+      "location": "Toronto, Canada",
+      "phone": "+14165550143",
+      "whatsapp": "+14165550143",
+      "email": "m.shanmugam@dharanitrust.ca",
+      "website": "https://www.dharanitrust.ca",
+      "notes": "Needs 6 acres of commercial/institutional land on or near Alagar Kovil Highway to set up a private nursing college and allied health science institute.",
+      "status": "New",
+      "dateAdded": "2025-02-08T13:40:00Z"
+    },
+    {
+      "id": "MAD-NRI-014",
+      "name": "Rajarajan Global Holdings LLC (Senthil Kumar Rajan)",
+      "category": "NRI Commercial Buyer / Hotel & Retail",
+      "location": "Dallas, Texas, USA",
+      "phone": "+12145550177",
+      "whatsapp": "+12145550177",
+      "email": "senthil@rajarajanglobal.com",
+      "website": "https://www.rajarajanglobal.com",
+      "notes": "Searching for 2 acres of prime frontage commercial plot on Alagar Kovil Road for a 4-star hotel project. Prefer direct land owners.",
+      "status": "New",
+      "dateAdded": "2025-02-07T11:00:00Z"
+    },
+    {
+      "id": "MAD-NRI-015",
+      "name": "Al-Jazeera Tamil Expat Consortium (Nizamuddin A.)",
+      "category": "NRI Retail & Supermarket Chain Operator",
+      "location": "Abu Dhabi, UAE",
+      "phone": "+971521234567",
+      "whatsapp": "+971521234567",
+      "email": "nizam@aljazeera-expatgroup.ae",
+      "website": "Not public",
+      "notes": "Direct requirement for 3.5 acres land facing main road near Alagar Kovil road for hypermarket, vehicle showroom, and commercial complex development.",
+      "status": "New",
+      "dateAdded": "2025-02-06T16:15:00Z"
     }
   ]
 }

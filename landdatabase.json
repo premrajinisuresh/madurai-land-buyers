@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-10T21:02:02.498Z",
-    "totalLeads": 564,
-    "rotationIndex": 4
+    "lastRun": "2026-12-11T00:01:52.436Z",
+    "totalLeads": 578,
+    "rotationIndex": 5
   },
   "leads": [
     {
@@ -7336,6 +7336,188 @@
       "notes": "Direct private buyer group acquiring 2+ acres along Alagar Kovil Road to build long-term healthcare rental infrastructure for diagnostic chains.",
       "status": "New",
       "dateAdded": "2024-05-24T17:05:00Z"
+    },
+    {
+      "id": "LEAD-MDU-001",
+      "name": "Velammal Educational Trust (Madurai Expansion Cell)",
+      "category": "Educational Trust / Corporate School Chain",
+      "location": "Alagar Kovil Main Road (Near Appanthirupathi), Madurai",
+      "phone": "+91 452 2465242",
+      "whatsapp": "+91 94433 81200",
+      "email": "infrastructure@velammal.edu.in",
+      "website": "https://www.velammal.edu.in",
+      "notes": "Direct buyer seeking 8-12 acres of contiguous institutional land for a new CBSE senior secondary campus annexe. Prefer clear-title land on or within 500m of Alagar Kovil Highway.",
+      "status": "New",
+      "dateAdded": "2025-05-10T08:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-002",
+      "name": "TVS Educational Society (Infrastructure Division)",
+      "category": "Corporate Educational Foundation",
+      "location": "K. Pudur - Alagar Kovil Link Road, Madurai",
+      "phone": "+91 452 2532520",
+      "whatsapp": "+91 98421 44320",
+      "email": "landacquisition@tvstrust.org",
+      "website": "https://www.tvses.org",
+      "notes": "Looking to acquire 5 to 8 acres for an upgraded sports & vocational arts annexe block. Immediate funding ready; strict requirement for non-agricultural or convertibility-ready titles.",
+      "status": "New",
+      "dateAdded": "2025-05-11T09:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-003",
+      "name": "Queen Mira International School (Campus Expansion Board)",
+      "category": "Private K-12 Educational Institution",
+      "location": "Kadachanendal - Alagar Kovil Belt, Madurai",
+      "phone": "+91 452 2091100",
+      "whatsapp": "+91 98421 91100",
+      "email": "directors.office@queenmira.com",
+      "website": "https://www.queenmira.com",
+      "notes": "Direct buyer requirement for 6+ acres to construct a dedicated primary wing and hostel annexe. Needs minimum 60ft road frontage along Madurai-Alagar Kovil stretch.",
+      "status": "New",
+      "dateAdded": "2025-05-11T14:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-005",
+      "name": "Mahatma Schools Group (E.R.H.S. Trust Expansion Wing)",
+      "category": "Educational Trust",
+      "location": "Alagar Kovil Corridor (Sundaranadar Bus Stop Area), Madurai",
+      "phone": "+91 452 2531122",
+      "whatsapp": "+91 94426 33100",
+      "email": "campusproject@mahatmaschools.org",
+      "website": "https://www.mahatmaschools.org",
+      "notes": "Targeting 4 to 7 acres for expanding junior campus and extracurricular complex. Requires DTCP layout potential or approved commercial plot.",
+      "status": "New",
+      "dateAdded": "2025-05-12T11:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-006",
+      "name": "Sri Chaitanya Techno School Group (South TN Real Estate Cell)",
+      "category": "National Educational Corporate",
+      "location": "Kadachanendal, Alagar Kovil Road, Madurai",
+      "phone": "+91 44 40005555",
+      "whatsapp": "+91 91766 01234",
+      "email": "tn.landprocurement@srichaitanya.net",
+      "website": "https://www.srichaitanya.net",
+      "notes": "Aggressively searching for 3 to 5 acres along the main Alagar Kovil Highway for a high-density urban school campus. Outright purchase, no joint venture.",
+      "status": "New",
+      "dateAdded": "2025-05-13T08:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-007",
+      "name": "KLN Educational Trust (Infra & Land Advisory Board)",
+      "category": "Higher Education Trust",
+      "location": "Alagar Kovil Link Road, Madurai North",
+      "phone": "+91 452 2698971",
+      "whatsapp": "+91 94437 22880",
+      "email": "secretary@klnce.edu",
+      "website": "https://www.klnce.edu",
+      "notes": "Seeking 10+ acres for future pharmacy and paramedical institute expansion. Prefers elevated ground with direct highway access along Alagar Kovil route.",
+      "status": "New",
+      "dateAdded": "2025-05-13T13:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-008",
+      "name": "Narayana Educational Institutions (TN Campus Ops)",
+      "category": "National K-12 / Coaching Group",
+      "location": "Alagar Kovil Main Road (Near Tallakulam-K.Pudur Stretch), Madurai",
+      "phone": "+91 44 49009999",
+      "whatsapp": "+91 99406 88777",
+      "email": "realestate.tn@narayanagroup.com",
+      "website": "https://www.narayanagroup.com",
+      "notes": "Direct institutional buyer looking for 3-6 acres within 10 km of Madurai junction along Alagar Kovil route. Budget approved for FY 2025-26 acquisition.",
+      "status": "New",
+      "dateAdded": "2025-05-13T16:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-009",
+      "name": "Subbalakshmi Lakshmipathy Foundation",
+      "category": "Autonomous Higher Education Trust",
+      "location": "Alagar Kovil Highway Belt, Madurai",
+      "phone": "+91 452 2693871",
+      "whatsapp": "+91 98430 53937",
+      "email": "president@slf.edu.in",
+      "website": "https://www.slf.edu.in",
+      "notes": "Looking to acquire 10-20 acres for expanding design, media, and hospitality management satellite extension campus in North Madurai.",
+      "status": "New",
+      "dateAdded": "2025-05-14T09:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-010",
+      "name": "Vikaasa World School / PST Trust",
+      "category": "International School Operator",
+      "location": "Appanthirupathi, Alagar Kovil Highway, Madurai",
+      "phone": "+91 452 2422030",
+      "whatsapp": "+91 98421 66200",
+      "email": "trustee@vikaasa.org",
+      "website": "https://www.vikaasa.org",
+      "notes": "Direct inquiry for 5-8 acres for a day-boarding campus extension. Requires clear single-owner title deed with easy bus fleet connectivity.",
+      "status": "New",
+      "dateAdded": "2025-05-14T11:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-011",
+      "name": "Sethu Educational Trust (Madurai North Project Office)",
+      "category": "Technical & Arts College Group",
+      "location": "Alagar Kovil Road Corridor, Madurai",
+      "phone": "+91 452 2523211",
+      "whatsapp": "+91 94431 52321",
+      "email": "land@sethu.ac.in",
+      "website": "https://www.sethu.ac.in",
+      "notes": "Planning an integrated skill-development and research center annex. Needs 12 to 18 acres of land. Prefer single transaction parcel near main arterial road.",
+      "status": "New",
+      "dateAdded": "2025-05-14T15:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-012",
+      "name": "Maharishi Vidya Mandir Educational Trust (Madurai Unit)",
+      "category": "CBSE Franchise / Trust Network",
+      "location": "Kadachanendal / K.Pudur Outer, Alagar Kovil Road, Madurai",
+      "phone": "+91 44 28362222",
+      "whatsapp": "+91 94440 12890",
+      "email": "mvm expansion.mdu@maharishividyamandir.com",
+      "website": "https://www.maharishividyamandir.com",
+      "notes": "Requirements: 4 to 6 acres for establishing a modern campus annexe. High interest in sites between Mattuthavani connection and Alagar Kovil temple foothills.",
+      "status": "New",
+      "dateAdded": "2025-05-15T08:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-013",
+      "name": "Yadava Educational Trust (Infrastructure Expansion Committee)",
+      "category": "Educational Trust",
+      "location": "Thiruppalai - Alagar Kovil Road Axis, Madurai",
+      "phone": "+91 452 2680322",
+      "whatsapp": "+91 98421 80322",
+      "email": "infrastructure@yadavacollege.org",
+      "website": "https://www.yadavacollege.org",
+      "notes": "Looking to acquire contiguous 8 to 15 acres of land near current institutional cluster off Alagar Kovil road for women's college expansion.",
+      "status": "New",
+      "dateAdded": "2025-05-15T10:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-014",
+      "name": "Annai Educational and Charitable Trust",
+      "category": "Private Allied Health Trust",
+      "location": "Alagar Kovil Main Road (Near Reserve Line Extension), Madurai",
+      "phone": "+91 452 2539090",
+      "whatsapp": "Not public",
+      "email": "annaitrust.mdu@gmail.com",
+      "website": "Not public",
+      "notes": "Requires 3.5 to 5 acres of commercial/institutional plot for a specialized physiotherapy and nursing annexe institute. Clear access to 40+ ft road mandatory.",
+      "status": "New",
+      "dateAdded": "2025-05-15T12:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-015",
+      "name": "Muthu Educational Trust (Madurai North Project)",
+      "category": "Higher Secondary & Polytechnic Group",
+      "location": "Appanthirupathi Junction / Alagar Kovil Highway, Madurai",
+      "phone": "+91 452 2482200",
+      "whatsapp": "+91 98941 22200",
+      "email": "projects@muthuedu.in",
+      "website": "https://www.muthuedu.in",
+      "notes": "High-intent buyer seeking 6 to 10 acres of land suitable for conversion into institutional use. Ready to initiate immediate legal due diligence upon document receipt.",
+      "status": "New",
+      "dateAdded": "2025-05-15T14:30:00Z"
     }
   ]
 }

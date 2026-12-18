@@ -1,6 +1,10 @@
 {
   "metadata": {
+<<<<<<< Updated upstream
     "lastRun": "2026-12-18T00:02:19.163Z",
+=======
+    "lastRun": "2026-12-18T00:02:44.037Z",
+>>>>>>> Stashed changes
     "totalLeads": 1498,
     "rotationIndex": 0
   },
@@ -19285,6 +19289,7 @@
       "dateAdded": "2024-03-30T14:10:00Z"
     },
     {
+<<<<<<< Updated upstream
       "id": "LEAD-MDU-001",
       "name": "Neuberg Diagnostics (South India Infrastructure Division)",
       "category": "Diagnostic Chain Expansion",
@@ -19478,6 +19483,201 @@
       "notes": "Requires 30 to 50 Cents land parcel along Alagar Kovil Highway near Kadachanendal for developing a regional diagnostic center with ample customer parking.",
       "status": "New",
       "dateAdded": "2024-03-29T17:00:00Z"
+=======
+      "id": "LEAD-MDU-101",
+      "name": "Neuberg Diagnostics Infrastructure & Expansion Division",
+      "category": "Diagnostic Center Chain",
+      "location": "Alagar Kovil Highway (Near Surveyor Colony Junction), Madurai",
+      "phone": "+91 44 4850 0000",
+      "whatsapp": "+91 98408 22110",
+      "email": "projects.south@neubergdiagnostics.com",
+      "website": "https://neubergdiagnostics.com",
+      "notes": "Seeking 25 to 40 cents (10,800 - 17,400 sq. ft.) of prime commercial land directly facing Alagar Kovil Main Road. Requirement for a flagship 24/7 automated central lab and MRI/CT diagnostic hub. Prefers clear-title land with minimum 60 ft frontage.",
+      "status": "New",
+      "dateAdded": "2024-10-18T09:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-102",
+      "name": "Aarthi Scans & Labs Commercial Real Estate Team",
+      "category": "Healthcare & Diagnostics",
+      "location": "Alagar Kovil Road (K.K. Nagar / Mellur Stretch), Madurai",
+      "phone": "+91 452 253 9000",
+      "whatsapp": "+91 98410 44555",
+      "email": "expansion@aarthiscans.com",
+      "website": "https://aarthiscans.com",
+      "notes": "Direct corporate buyer looking for 30 to 50 cents commercial plot near K.K. Nagar - Alagar Kovil Road junction. Purpose: Constructing a 4-storey standalone advanced radiology and path lab unit. Budget pre-approved for high-visibility locations.",
+      "status": "New",
+      "dateAdded": "2024-10-19T11:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-103",
+      "name": "Metropolis Healthcare South Region Infrastructure Wing",
+      "category": "Diagnostic Center Chain",
+      "location": "Kadachanendal - Alagar Kovil Highway Corridor, Madurai",
+      "phone": "+91 22 3399 3939",
+      "whatsapp": "+91 91766 88990",
+      "email": "land.acquisition@metropolisindia.com",
+      "website": "https://www.metropolisindia.com",
+      "notes": "Looking for 15,000 to 25,000 sq. ft. commercial land along the rapidly growing Kadachanendal - Alagar Kovil stretch. Targeted for a greenfield regional processing laboratory and day-care sample collection hub.",
+      "status": "New",
+      "dateAdded": "2024-10-20T14:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-104",
+      "name": "Apollo Diagnostics (Apollo Health & Lifestyle Ltd)",
+      "category": "Healthcare & Diagnostics Chain",
+      "location": "Alagar Kovil Road (Near Tallakulam / Outpost), Madurai",
+      "phone": "+91 44 4000 7000",
+      "whatsapp": "+91 98844 12340",
+      "email": "retail.realestate@apollohl.com",
+      "website": "https://www.apollodiagnostics.in",
+      "notes": "Corporate land acquisition requirement: 20 to 35 cents on Alagar Kovil main stretch between Outpost and K.K. Nagar Arch. Required for establishing an integrated Apollo Diagnostic Centre with PET-CT and wellness screening facilities.",
+      "status": "New",
+      "dateAdded": "2024-10-21T08:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-105",
+      "name": "Medall Healthcare Private Limited Projects Desk",
+      "category": "Diagnostic Center Chain",
+      "location": "Alagar Kovil Highway (Appanthirupathi / Surveyor Colony Area), Madurai",
+      "phone": "+91 44 4347 5000",
+      "whatsapp": "+91 95000 67891",
+      "email": "projects@medall.in",
+      "website": "https://www.medall.in",
+      "notes": "Direct buyer requirement for 0.5 to 0.75 acres along Alagar Kovil Road. Focus on setting up a state-of-the-art diagnostic and molecular testing campus with ample customer parking. Requires 80 ft main road frontage.",
+      "status": "New",
+      "dateAdded": "2024-10-21T16:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-106",
+      "name": "Vijaya Medical Trust Diagnostic & Research Wing",
+      "category": "Healthcare Trust / Diagnostic Division",
+      "location": "Alagar Kovil Main Road (Near Reserve Line / Race Course Area), Madurai",
+      "phone": "+91 452 252 4433",
+      "whatsapp": "Not public",
+      "email": "trust.projects@vijayamedical.org",
+      "website": "Not public",
+      "notes": "Institutional buyer seeking 40 to 60 cents plot for constructing a non-profit integrated diagnostic research & polyclinic building on Alagar Kovil Road. Immediate funding available for clear title properties.",
+      "status": "New",
+      "dateAdded": "2024-10-22T09:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-107",
+      "name": "Dr. Lal PathLabs Commercial Property Division",
+      "category": "Diagnostic Center Chain",
+      "location": "Alagar Kovil Highway (K.K. Nagar Junction to Mattuthavani Link), Madurai",
+      "phone": "+91 11 3988 5050",
+      "whatsapp": "+91 98110 99887",
+      "email": "realestate.south@lalpathlabs.com",
+      "website": "https://www.lalpathlabs.com",
+      "notes": "Requires 18,000 to 30,000 sq. ft. roadside plot along Alagar Kovil Highway. Planned development: Centralized automated reference testing facility with drive-thru sample collection bays. Prefer corner plots.",
+      "status": "New",
+      "dateAdded": "2024-10-22T13:40:00Z"
+    },
+    {
+      "id": "LEAD-MDU-108",
+      "name": "Subam Scans & Diagnostic Centre Group",
+      "category": "Regional Diagnostic Chain",
+      "location": "Alagar Kovil Main Road (Surveyor Colony / Kadachanendal), Madurai",
+      "phone": "+91 452 245 6789",
+      "whatsapp": "+91 94431 56789",
+      "email": "management@subamscans.in",
+      "website": "https://www.subamscans.in",
+      "notes": "Promoter-led land search: Looking for 20 to 30 cents commercial land to expand their main diagnostic campus. Must have 3-phase commercial power grid access nearby and wide road frontage.",
+      "status": "New",
+      "dateAdded": "2024-10-23T10:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-109",
+      "name": "Tenet Diagnostics South Infrastructure Cell",
+      "category": "Diagnostic Center Chain",
+      "location": "Alagar Kovil Road Corridor, Madurai",
+      "phone": "+91 40 4545 7777",
+      "whatsapp": "+91 90000 88776",
+      "email": "expansions@tenetdiagnostics.in",
+      "website": "https://www.tenetdiagnostics.in",
+      "notes": "Searching for 25 to 45 cents on Alagar Kovil Highway. Purpose: Greenfield 3 Tesla MRI & 128-Slice CT diagnostic center. Looking for immediate sale deed transaction with clear DTCP/LPA approvals.",
+      "status": "New",
+      "dateAdded": "2024-10-23T15:25:00Z"
+    },
+    {
+      "id": "LEAD-MDU-110",
+      "name": "Thyrocare Regional Hub Development Wing",
+      "category": "Diagnostic Center Chain",
+      "location": "Alagar Kovil Highway (Near Pudur / K.K. Nagar bypass), Madurai",
+      "phone": "+91 22 3090 0000",
+      "whatsapp": "+91 93200 01234",
+      "email": "zonal.property@thyrocare.com",
+      "website": "https://www.thyrocare.com",
+      "notes": "Requires 12,000 - 20,000 sq. ft. commercial land for a regional processing lab hub in North Madurai along Alagar Kovil stretch. Ready for outright purchase or long-term 30-year land lease.",
+      "status": "New",
+      "dateAdded": "2024-10-24T09:50:00Z"
+    },
+    {
+      "id": "LEAD-MDU-111",
+      "name": "Devaki Cancer & Diagnostic Institute Projects",
+      "category": "Specialized Healthcare & Imaging",
+      "location": "Alagar Kovil Road (Near Sundaram Park / K.K. Nagar), Madurai",
+      "phone": "+91 452 258 1122",
+      "whatsapp": "+91 98421 99001",
+      "email": "admin@devakihospitals.com",
+      "website": "http://www.devakihospitals.com",
+      "notes": "Direct requirement for 0.75 to 1.0 acre of land facing Alagar Kovil Road for establishing an advanced nuclear medicine & diagnostic imaging annex. Prefer flat land with clear access for heavy medical vehicles.",
+      "status": "New",
+      "dateAdded": "2024-10-24T12:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-112",
+      "name": "Trustlab Diagnostics Infrastructure Unit",
+      "category": "Diagnostic Center Chain",
+      "location": "Alagar Kovil Highway (Kadachanendal Junction), Madurai",
+      "phone": "+91 40 2333 4455",
+      "whatsapp": "+91 98850 33445",
+      "email": "projects@trustlabdiagnostics.com",
+      "website": "https://www.trustlabdiagnostics.com",
+      "notes": "Direct buyer requirement: 15 to 25 cents on Alagar Kovil Main Road. Targeted for establishing an automated pathological testing and routine diagnostic center to serve Madurai North suburbs.",
+      "status": "New",
+      "dateAdded": "2024-10-24T16:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-113",
+      "name": "Kauvery Diagnostics Outreach Development Cell",
+      "category": "Hospital & Diagnostic Chain",
+      "location": "Alagar Kovil Road (Near Outpost / K.K. Nagar East), Madurai",
+      "phone": "+91 44 4000 6000",
+      "whatsapp": "+91 99400 55667",
+      "email": "landbank@kauveryhospital.com",
+      "website": "https://www.kauveryhospital.com",
+      "notes": "Kauvery Group is looking for 0.5 to 1.2 acres on Alagar Kovil Road to construct a standalone high-tech diagnostic hub and day-care surgical center. Prefers land free of environmental or canal easements.",
+      "status": "New",
+      "dateAdded": "2024-10-25T08:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-114",
+      "name": "Microthera Imaging & Lab Network Group",
+      "category": "Regional Diagnostics Provider",
+      "location": "Alagar Kovil Highway (Appanthirupathi Belt), Madurai",
+      "phone": "+91 452 422 1800",
+      "whatsapp": "+91 97900 12890",
+      "email": "expansion@microthera.in",
+      "website": "Not public",
+      "notes": "Looking for 20 to 35 cents of commercial land along the expanding Alagar Kovil Highway. Intent is to build a modern pathology lab, ultrasound, and digital X-ray screening facility with customer parking.",
+      "status": "New",
+      "dateAdded": "2024-10-25T11:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-115",
+      "name": "Meenakshi Mission Hospital Diagnostic Expansion Wing",
+      "category": "Hospital & Diagnostic Trust",
+      "location": "Alagar Kovil Main Road (Surveyor Colony Corridor), Madurai",
+      "phone": "+91 452 258 0580",
+      "whatsapp": "+91 98426 77800",
+      "email": "infrastructure@mmhrc.in",
+      "website": "https://www.meenakshimission.org",
+      "notes": "Institutional buyer seeking 40 to 80 cents land along Alagar Kovil Highway to set up a dedicated Satellite Advanced Diagnostic & Health Checkup Center. Direct deal only; quick settlement terms.",
+      "status": "New",
+      "dateAdded": "2024-10-25T14:15:00Z"
+>>>>>>> Stashed changes
     }
   ]
 }

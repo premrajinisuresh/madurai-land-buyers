@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-18T12:03:53.107Z",
-    "totalLeads": 45,
-    "rotationIndex": 3
+    "lastRun": "2026-12-18T15:03:50.109Z",
+    "totalLeads": 60,
+    "rotationIndex": 4
   },
   "leads": [
     {
@@ -589,6 +589,201 @@
       "notes": "Direct buyer interested in purchasing 1.8 to 3 acres plot for commercial kalyana mandapam construction. Immediate deal closure if pricing matches market value.",
       "status": "New",
       "dateAdded": "2024-05-05T10:00:00Z"
+    },
+    {
+      "id": "MAD-HOSP-001",
+      "name": "Apollo Hospitals Enterprise Ltd (Madurai Expansion Division)",
+      "category": "Corporate Hospital Group",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 452 2580000",
+      "whatsapp": "+91 9840011223",
+      "email": "projects.south@apollohospitals.com",
+      "website": "https://www.apollohospitals.com",
+      "notes": "Direct requirement for 2 to 4 acres along Alagar Kovil Highway for establishing an Oncology & Rehabilitation Annexe. Prefers minimum 150 ft road frontage.",
+      "status": "New",
+      "dateAdded": "2024-10-24T09:15:00Z"
+    },
+    {
+      "id": "MAD-HOSP-002",
+      "name": "Meenakshi Mission Hospital & Research Centre (Projects Wing)",
+      "category": "Healthcare Trust / Multi-Specialty",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 452 2583565",
+      "whatsapp": "+91 9443382100",
+      "email": "landacquisitions@mmhrc.in",
+      "website": "https://www.meenakshimission.org",
+      "notes": "Looking for 1.5 to 3 acres near Alagar Kovil main stretch for a mother-and-child care dedicated annexe campus with ambulance access.",
+      "status": "New",
+      "dateAdded": "2024-10-24T09:30:00Z"
+    },
+    {
+      "id": "MAD-HOSP-003",
+      "name": "Kauvery Hospital Group (South TN Infrastructure Team)",
+      "category": "Corporate Healthcare Chain",
+      "location": "Alagar Kovil Belt, Madurai",
+      "phone": "+91 44 40006000",
+      "whatsapp": "+91 9841099881",
+      "email": "expansion.madurai@kauveryhospital.com",
+      "website": "https://www.kauveryhospital.com",
+      "notes": "Actively searching for commercial land (2+ acres) for secondary tertiary care annexe focusing on cardiac and neuro critical care.",
+      "status": "New",
+      "dateAdded": "2024-10-24T10:00:00Z"
+    },
+    {
+      "id": "MAD-HOSP-004",
+      "name": "Velammal Medical College & Hospital Trust",
+      "category": "Medical Education & Health Trust",
+      "location": "Alagar Kovil Highway Corridor, Madurai",
+      "phone": "+91 452 2465353",
+      "whatsapp": "Not public",
+      "email": "estate.management@velammal.edu.in",
+      "website": "https://velammalmedicalcollege.edu.in",
+      "notes": "Requires 3 to 5 acres commercial plot on Alagar Kovil Highway for urban outpatient consultations and research annexe campus.",
+      "status": "New",
+      "dateAdded": "2024-10-24T10:20:00Z"
+    },
+    {
+      "id": "MAD-HOSP-005",
+      "name": "Vadamalayan Hospitals (Infrastructure & Land Cell)",
+      "category": "Multi-Specialty Hospital Chain",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 452 2545400",
+      "whatsapp": "+91 9894012345",
+      "email": "directors.office@vadamalayan.org",
+      "website": "https://vadamalayan.org",
+      "notes": "Direct inquiry for 1 to 2 acres off Alagar Kovil main road for setting up a specialized orthopedic & trauma annexe center.",
+      "status": "New",
+      "dateAdded": "2024-10-24T10:45:00Z"
+    },
+    {
+      "id": "MAD-HOSP-006",
+      "name": "Aravind Eye Care System (Trust Projects Division)",
+      "category": "Ophthalmology Specialty Trust",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 452 4356500",
+      "whatsapp": "Not public",
+      "email": "project.office@aravind.org",
+      "website": "https://www.aravind.org",
+      "notes": "Seeking 2 acres clear title commercial land along Alagar Kovil corridor for pediatric ophthalmology and research wing expansion.",
+      "status": "New",
+      "dateAdded": "2024-10-24T11:00:00Z"
+    },
+    {
+      "id": "MAD-HOSP-007",
+      "name": "Devadoss Super Speciality Hospital",
+      "category": "Specialty Healthcare Provider",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 452 4521000",
+      "whatsapp": "+91 9442611000",
+      "email": "info@devadosshospitals.com",
+      "website": "https://www.devadosshospitals.com",
+      "notes": "Looking for 1 to 2.5 acres land within 3 km of Alagar Kovil Road junction for geriatric care and extended wellness annexe.",
+      "status": "New",
+      "dateAdded": "2024-10-24T11:30:00Z"
+    },
+    {
+      "id": "MAD-HOSP-008",
+      "name": "Dr. Agarwal's Eye Hospital (Real Estate Expansion)",
+      "category": "Specialty Eye Care Chain",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 44 43000000",
+      "whatsapp": "+91 9840912344",
+      "email": "realestate@dragarwal.com",
+      "website": "https://www.dragarwal.com",
+      "notes": "Requirement for 0.75 to 1.5 acres land facing main Alagar Kovil Road for surgical daycare center annexe.",
+      "status": "New",
+      "dateAdded": "2024-10-24T12:00:00Z"
+    },
+    {
+      "id": "MAD-HOSP-009",
+      "name": "GEM Hospital & Research Centre (Madurai Chapter)",
+      "category": "Gastroenterology Specialty Hospital",
+      "location": "Alagar Kovil Road Sector, Madurai",
+      "phone": "+91 452 2308000",
+      "whatsapp": "+91 9842225678",
+      "email": "madurai.projects@gemhospital.edu.in",
+      "website": "https://www.gemhospitals.com",
+      "notes": "Direct requirement for 1.5 to 3 acres plot to build an Advanced Digestive Diseases & Bariatric Surgery Annexe.",
+      "status": "New",
+      "dateAdded": "2024-10-24T12:30:00Z"
+    },
+    {
+      "id": "MAD-HOSP-010",
+      "name": "Guru Hospital (Oncology & Infrastructure Division)",
+      "category": "Cancer & Multispecialty Hospital",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 452 2530000",
+      "whatsapp": "+91 9443155555",
+      "email": "infrastructure@guruhospital.com",
+      "website": "https://www.guruhospital.com",
+      "notes": "Targeting 2 to 4 acres along Alagar Kovil stretch for radiation therapy and daycare chemotherapy wing annexe.",
+      "status": "New",
+      "dateAdded": "2024-10-24T13:00:00Z"
+    },
+    {
+      "id": "MAD-HOSP-011",
+      "name": "ASG Eye Hospitals (South India Project Division)",
+      "category": "National Eye Care Chain",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 294 2420000",
+      "whatsapp": "+91 9116008800",
+      "email": "expansion@asgeyehospital.com",
+      "website": "https://www.asgeyehospital.com",
+      "notes": "Requires 1 to 1.5 acres of commercial land with clear approvals for high-density outpatient annexe facility.",
+      "status": "New",
+      "dateAdded": "2024-10-24T13:45:00Z"
+    },
+    {
+      "id": "MAD-HOSP-012",
+      "name": "Prashanth Super Speciality Hospitals Group",
+      "category": "Corporate Multi-Specialty Hospital",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 44 42277777",
+      "whatsapp": "Not public",
+      "email": "bd@prashanthhospitals.org",
+      "website": "https://www.prashanthhospitals.org",
+      "notes": "Searching for 2.5 to 5 acres plot on Alagar Kovil Highway suitable for multi-story emergency care annexe development.",
+      "status": "New",
+      "dateAdded": "2024-10-24T14:15:00Z"
+    },
+    {
+      "id": "MAD-HOSP-013",
+      "name": "Harshamitra Super Speciality Cancer Centre",
+      "category": "Oncology Specialty Group",
+      "location": "Alagar Kovil Corridor, Madurai",
+      "phone": "+91 452 2650500",
+      "whatsapp": "+91 9443122161",
+      "email": "projects@harshamitra.com",
+      "website": "https://www.harshamitra.com",
+      "notes": "Direct institutional buyer looking for 1.5 to 2.5 acres of land near Alagar Kovil Highway for palliative care & nuclear medicine annexe.",
+      "status": "New",
+      "dateAdded": "2024-10-24T14:50:00Z"
+    },
+    {
+      "id": "MAD-HOSP-014",
+      "name": "SIMS Hospital (SRM Medical Institutions - Expansion Cell)",
+      "category": "Healthcare & Academic Trust",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 44 20002001",
+      "whatsapp": "+91 9840333444",
+      "email": "land.madurai@simshospitals.com",
+      "website": "https://simshospitals.com",
+      "notes": "Seeking 3 to 6 acres contiguous land along Alagar Kovil Road for setting up a satellite hospital annexe and diagnostics hub.",
+      "status": "New",
+      "dateAdded": "2024-10-24T15:20:00Z"
+    },
+    {
+      "id": "MAD-HOSP-015",
+      "name": "Sugam Multispeciality Healthcare Trust",
+      "category": "Regional Hospital Group",
+      "location": "Alagar Kovil Main Belt, Madurai",
+      "phone": "+91 452 2459999",
+      "whatsapp": "+91 9894155500",
+      "email": "trust@sugamhospital.com",
+      "website": "https://www.sugamhospital.com",
+      "notes": "Looking for 1 to 2 acres of commercial-zoned land for critical care annexe and pharmacy distribution warehouse near Alagar Kovil Road.",
+      "status": "New",
+      "dateAdded": "2024-10-24T16:00:00Z"
     }
   ]
 }

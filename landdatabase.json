@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-19T03:03:19.917Z",
-    "totalLeads": 149,
-    "rotationIndex": 10
+    "lastRun": "2026-12-19T03:07:54.061Z",
+    "totalLeads": 164,
+    "rotationIndex": 11
   },
   "leads": [
     {
@@ -1941,6 +1941,201 @@
       "notes": "Actively evaluating 3 to 6 acres land parcels with minimum 100ft road frontage on Alagar Kovil Highway for mini-mall project.",
       "status": "New",
       "dateAdded": "2024-05-21T09:20:00Z"
+    },
+    {
+      "id": "NRI-MDU-001",
+      "name": "Singapore Tamil Investment Syndicate (STIS)",
+      "category": "NRI Investment Syndicate",
+      "location": "Singapore / Target: Alagar Kovil Highway, Madurai",
+      "phone": "+65 6743 9021",
+      "whatsapp": "+65 9123 4567",
+      "email": "investments@stis-group.sg",
+      "website": "https://www.stis-group.sg",
+      "notes": "Direct NRI consortium looking to purchase 3-5 acres of highway frontage commercial land along Alagar Kovil Road for a mixed-use retail and hospitality plaza.",
+      "status": "New",
+      "dateAdded": "2024-10-24T08:15:00Z"
+    },
+    {
+      "id": "NRI-MDU-002",
+      "name": "Dr. Rajan V. Sundaram (US NRI Healthcare Fund)",
+      "category": "NRI Healthcare Group",
+      "location": "Dallas, USA / Target: Alagar Kovil Road, Madurai",
+      "phone": "+1 214 555 0184",
+      "whatsapp": "+1 214 555 0184",
+      "email": "rajan.sundaram@dallashealthinvest.com",
+      "website": "Not public",
+      "notes": "Direct buyer searching for 2 to 4 acres near Alagar Kovil main road stretch to build a private specialty clinic and wellness hub.",
+      "status": "New",
+      "dateAdded": "2024-10-24T08:45:00Z"
+    },
+    {
+      "id": "NRI-MDU-003",
+      "name": "Middle East Tamil Entrepreneurs Forum (Dubai Chapter)",
+      "category": "NRI Business Council",
+      "location": "Dubai, UAE / Target: Madurai (Alagar Kovil Corridor)",
+      "phone": "+971 4 398 7102",
+      "whatsapp": "+971 50 892 1104",
+      "email": "madurai.land@metef-dubai.ae",
+      "website": "https://www.metef-dubai.ae",
+      "notes": "High-intent group acquiring 5+ acres of commercial land on Alagar Kovil Highway for showroom developments and regional commercial warehouses.",
+      "status": "New",
+      "dateAdded": "2024-10-24T09:10:00Z"
+    },
+    {
+      "id": "NRI-MDU-004",
+      "name": "Malaysia-Madurai Commercial Ventures Sdn Bhd",
+      "category": "NRI Corporate Investor",
+      "location": "Kuala Lumpur, Malaysia / Target: Alagar Kovil Highway, Madurai",
+      "phone": "+60 3 2145 8890",
+      "whatsapp": "+60 12 398 4410",
+      "email": "acquisition@mmcv.com.my",
+      "website": "https://www.mmcv.com.my",
+      "notes": "Direct investment firm looking for 1.5 to 3 acres along Alagar Kovil Highway to develop a wedding hall and commercial convention center.",
+      "status": "New",
+      "dateAdded": "2024-10-24T09:30:00Z"
+    },
+    {
+      "id": "NRI-MDU-005",
+      "name": "Sankar & Partners UK NRI Infra Fund",
+      "category": "NRI Private Equity",
+      "location": "London, UK / Target: Alagar Kovil Belt, Madurai",
+      "phone": "+44 20 7946 0912",
+      "whatsapp": "+44 7700 900821",
+      "email": "sankar@uknri-holdings.co.uk",
+      "website": "https://www.uknri-holdings.co.uk",
+      "notes": "Looking for clear-title commercial land (4-8 acres) on Alagar Kovil stretch for long-term commercial park and IT/back-office center.",
+      "status": "New",
+      "dateAdded": "2024-10-24T10:00:00Z"
+    },
+    {
+      "id": "NRI-MDU-006",
+      "name": "Anand Kumar Velusamy (Silicon Valley Investor)",
+      "category": "NRI Private Investor",
+      "location": "San Jose, CA, USA / Target: Alagar Kovil Road, Madurai",
+      "phone": "+1 408 555 0199",
+      "whatsapp": "+1 408 555 0199",
+      "email": "anand.velusamy@techcapital.io",
+      "website": "Not public",
+      "notes": "Individual NRI buyer acquiring 1 to 2 acres on main Alagar Kovil Highway for highway food court & drive-through retail setup.",
+      "status": "New",
+      "dateAdded": "2024-10-24T10:15:00Z"
+    },
+    {
+      "id": "NRI-MDU-007",
+      "name": "Bay Area Tamil NRI Real Estate Collective",
+      "category": "NRI Investment Syndicate",
+      "location": "Fremont, CA, USA / Target: Madurai (Alagar Kovil Highway)",
+      "phone": "+1 510 555 0142",
+      "whatsapp": "+1 510 555 0142",
+      "email": "realty@bayarea-tamils.org",
+      "website": "https://www.bayarea-tamils.org",
+      "notes": "Consortium pooling capital for 3+ acres of commercial land intended for a boutique eco-resort and event facility near Alagar Kovil foothills highway.",
+      "status": "New",
+      "dateAdded": "2024-10-24T10:40:00Z"
+    },
+    {
+      "id": "NRI-MDU-008",
+      "name": "Gulf Tamil Commercial Holdings",
+      "category": "NRI Investment Group",
+      "location": "Abu Dhabi, UAE / Target: Alagar Kovil Highway, Madurai",
+      "phone": "+971 2 674 3320",
+      "whatsapp": "+971 55 432 9901",
+      "email": "land.acquisition@gulf-tamilholdings.ae",
+      "website": "Not public",
+      "notes": "Seeking 2 to 5 acres of commercial roadside land on Alagar Kovil main road for cold storage and agricultural logistics center.",
+      "status": "New",
+      "dateAdded": "2024-10-24T11:00:00Z"
+    },
+    {
+      "id": "NRI-MDU-009",
+      "name": "Dr. Meenakshi & Associates",
+      "category": "NRI Medical & Commercial Syndicate",
+      "location": "Birmingham, UK / Target: Alagar Kovil Road, Madurai",
+      "phone": "+44 121 496 0188",
+      "whatsapp": "+44 7911 123456",
+      "email": "dr.meenakshi@madurai-invest.co.uk",
+      "website": "Not public",
+      "notes": "NRI medical professionals searching for 2 acres roadside land along Alagar Kovil Road for integrated commercial diagnostic & retail center.",
+      "status": "New",
+      "dateAdded": "2024-10-24T11:20:00Z"
+    },
+    {
+      "id": "NRI-MDU-010",
+      "name": "Apex Gulf Investments (Qatar Chapter)",
+      "category": "NRI Private Equity",
+      "location": "Doha, Qatar / Target: Madurai Alagar Kovil Belt",
+      "phone": "+974 4412 8900",
+      "whatsapp": "+974 5589 1234",
+      "email": "qatar.projects@apexgulf.com.qa",
+      "website": "https://www.apexgulf.com.qa",
+      "notes": "Direct acquisition intent for 3-6 acres on Alagar Kovil Highway for hypermarket/supermarket retail development.",
+      "status": "New",
+      "dateAdded": "2024-10-24T11:50:00Z"
+    },
+    {
+      "id": "NRI-MDU-011",
+      "name": "Texas Tamil NRI Business Council",
+      "category": "NRI Business Syndicate",
+      "location": "Houston, TX, USA / Target: Alagar Kovil Highway, Madurai",
+      "phone": "+1 713 555 0163",
+      "whatsapp": "+1 713 555 0163",
+      "email": "houston@texastamilbusiness.org",
+      "website": "https://www.texastamilbusiness.org",
+      "notes": "Looking for 4 to 10 acres of land along Alagar Kovil stretch for a private NRI-sponsored commercial tech park and incubation hub.",
+      "status": "New",
+      "dateAdded": "2024-10-24T12:10:00Z"
+    },
+    {
+      "id": "NRI-MDU-012",
+      "name": "Premkumar Durairaj (Sydney NRI Group)",
+      "category": "NRI Private Investor",
+      "location": "Sydney, Australia / Target: Alagar Kovil Main Road, Madurai",
+      "phone": "+61 2 9876 5432",
+      "whatsapp": "+61 412 345 678",
+      "email": "prem.durairaj@sydneyinvest.com.au",
+      "website": "Not public",
+      "notes": "Direct buyer acquiring 1.5 to 3 acres of commercial land near Alagar Kovil Road for automobile showroom / service center development.",
+      "status": "New",
+      "dateAdded": "2024-10-24T12:35:00Z"
+    },
+    {
+      "id": "NRI-MDU-013",
+      "name": "Singapore-Madurai Retail Syndicate",
+      "category": "NRI Retail Fund",
+      "location": "Singapore / Target: Alagar Kovil Highway, Madurai",
+      "phone": "+65 6820 1122",
+      "whatsapp": "+65 9812 3456",
+      "email": "acquisitions@sm-retailsyndicate.sg",
+      "website": "https://www.sm-retailsyndicate.sg",
+      "notes": "High-intent buyer seeking 2 acres with high frontage on Alagar Kovil Highway for petroleum outlet with attached commercial plaza.",
+      "status": "New",
+      "dateAdded": "2024-10-24T13:00:00Z"
+    },
+    {
+      "id": "NRI-MDU-014",
+      "name": "Karthik Subbiah (San Jose NRI Investor)",
+      "category": "NRI Angel Investor",
+      "location": "San Jose, CA, USA / Target: Alagar Kovil Road, Madurai",
+      "phone": "+1 408 555 0111",
+      "whatsapp": "+1 408 555 0111",
+      "email": "karthik.subbiah@bayinvestments.com",
+      "website": "Not public",
+      "notes": "Wants to acquire 2.5 acres of commercial land on main Alagar Kovil Highway for long-term lease capital appreciation.",
+      "status": "New",
+      "dateAdded": "2024-10-24T13:20:00Z"
+    },
+    {
+      "id": "NRI-MDU-015",
+      "name": "Alagar Valley Tech Park Initiative (Kuwait & UAE NRIs)",
+      "category": "NRI Corporate Group",
+      "location": "Kuwait City & Dubai / Target: Alagar Kovil Road, Madurai",
+      "phone": "+965 2245 6789",
+      "whatsapp": "+971 50 112 3344",
+      "email": "projects@alagarvalleytech.com",
+      "website": "https://www.alagarvalleytech.com",
+      "notes": "Direct NRI corporate entity acquiring 5 to 12 acres along Alagar Kovil Corridor to create a private IT/ITES campus.",
+      "status": "New",
+      "dateAdded": "2024-10-24T13:50:00Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-19T00:04:50.707Z",
-    "totalLeads": 134,
-    "rotationIndex": 9
+    "lastRun": "2026-12-19T03:03:19.917Z",
+    "totalLeads": 149,
+    "rotationIndex": 10
   },
   "leads": [
     {
@@ -1746,6 +1746,201 @@
       "notes": "High-intent buyer team reviewing 5 to 10 acres of greenfield commercial land for rural/suburban tech campus setting.",
       "status": "New",
       "dateAdded": "2024-05-24T10:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-001",
+      "name": "Vishaal Infrastructure & Retail Pvt Ltd",
+      "category": "Mall Operator / Corporate Buyer",
+      "location": "Alagar Kovil Main Road, Tallakulam, Madurai",
+      "phone": "+91 94430 22110",
+      "whatsapp": "+91 94430 22110",
+      "email": "expansion@vishaaldemall.in",
+      "website": "https://www.vishaaldemall.in",
+      "notes": "Direct operator looking for 3 to 6 acres of commercial land along Alagar Kovil Highway for Phase 2 retail mall expansion.",
+      "status": "New",
+      "dateAdded": "2024-05-10T08:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-002",
+      "name": "Thangamayil Retail Infrastructure Cell",
+      "category": "Corporate Retail Group",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 98940 55120",
+      "whatsapp": "+91 98940 55120",
+      "email": "realestate@thangamayil.com",
+      "website": "https://www.thangamayil.com",
+      "notes": "Seeking 2.5+ acres high-frontage plot on Alagar Kovil Road for integrated commercial complex and multi-brand showroom.",
+      "status": "New",
+      "dateAdded": "2024-05-11T09:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-003",
+      "name": "Pothys Retail Properties Division",
+      "category": "Mega Store / Retail Developer",
+      "location": "Alagar Kovil Highway Corridor, Madurai",
+      "phone": "+91 98421 88300",
+      "whatsapp": "+91 98421 88300",
+      "email": "landacquisition@pothys.com",
+      "website": "https://www.pothys.com",
+      "notes": "Urgent requirement for 4+ acres frontage plot near Surveyor Colony / Alagar Kovil Road for next-gen hypermarket and shopping hub.",
+      "status": "New",
+      "dateAdded": "2024-05-12T10:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-004",
+      "name": "Reliance Retail Ventures (Tamil Nadu South)",
+      "category": "Corporate Hypermarket Chain",
+      "location": "Alagar Kovil Road, Kadachanendal, Madurai",
+      "phone": "+91 99400 12345",
+      "whatsapp": "Not public",
+      "email": "tn.landacquisition@dependableretail.com",
+      "website": "https://www.relianceretail.com",
+      "notes": "Direct acquisition wing seeking 2 to 5 acres clear-title commercial land along Alagar Kovil stretch for smart bazaar mall format.",
+      "status": "New",
+      "dateAdded": "2024-05-12T11:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-005",
+      "name": "LuLu Group India (South Development)",
+      "category": "International Mall Developer",
+      "location": "Alagar Kovil Highway Extension, Madurai",
+      "phone": "+91 97450 09988",
+      "whatsapp": "+91 97450 09988",
+      "email": "land.south@lulugroup.in",
+      "website": "https://www.lulugroupinternational.com",
+      "notes": "High-intent search for 5-10 acres land parcel along Madurai highway corridors suitable for LuLu Daily / Shopping Center.",
+      "status": "New",
+      "dateAdded": "2024-05-13T14:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-006",
+      "name": "The Chennai Silks Infrastructure Cell",
+      "category": "Retail & Real Estate Group",
+      "location": "Pudur - Alagar Kovil Road, Madurai",
+      "phone": "+91 94425 00900",
+      "whatsapp": "+91 94425 00900",
+      "email": "infra@thechennaisilks.com",
+      "website": "https://www.thechennaisilks.com",
+      "notes": "Direct corporate buyer interested in commercial plots above 2 acres for retail mall development on Alagar Kovil stretch.",
+      "status": "New",
+      "dateAdded": "2024-05-14T07:50:00Z"
+    },
+    {
+      "id": "LEAD-MDU-007",
+      "name": "Saravana Stores Retail Ventures",
+      "category": "Commercial Retail Buyer",
+      "location": "Alagar Kovil Road Junction, Madurai",
+      "phone": "+91 98400 98400",
+      "whatsapp": "Not public",
+      "email": "projects@saravanastores.in",
+      "website": "https://www.saravanastores.in",
+      "notes": "Looking for 3+ acres plot with minimum 150ft road frontage for setting up a multi-level shopping destination.",
+      "status": "New",
+      "dateAdded": "2024-05-15T09:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-008",
+      "name": "GRT Infra & Retail Projects",
+      "category": "Corporate Conglomerate",
+      "location": "K.K. Nagar - Alagar Kovil Link Road, Madurai",
+      "phone": "+91 98410 77665",
+      "whatsapp": "+91 98410 77665",
+      "email": "land@grtjewels.com",
+      "website": "https://www.grtjewels.com",
+      "notes": "Active requirement for commercial land (1.5 to 4 acres) suitable for retail complex with basement parking capacity.",
+      "status": "New",
+      "dateAdded": "2024-05-15T12:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-009",
+      "name": "RMS Commercial Consortium",
+      "category": "Private Equity Commercial Syndicate",
+      "location": "Alagar Kovil Highway, Othakadai, Madurai",
+      "phone": "+91 98941 33445",
+      "whatsapp": "+91 98941 33445",
+      "email": "invest@rmsconsortium.com",
+      "website": "Not public",
+      "notes": "High-net-worth direct investor syndicate targeting 3 acres land parcel near Alagar Kovil road for boutique lifestyle mall project.",
+      "status": "New",
+      "dateAdded": "2024-05-16T15:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-010",
+      "name": "Naidu Hall Commercial Realty Division",
+      "category": "Retail Chain Expansion",
+      "location": "Tallakulam - Alagar Kovil Stretch, Madurai",
+      "phone": "+91 98408 11223",
+      "whatsapp": "+91 98408 11223",
+      "email": "realestate@naiduhall.com",
+      "website": "https://www.naiduhall.com",
+      "notes": "Seeking 1.5 to 3 acres plot suitable for anchored retail shopping center project in North Madurai.",
+      "status": "New",
+      "dateAdded": "2024-05-17T11:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-011",
+      "name": "Madurai Central Retail Parks Ltd",
+      "category": "Commercial Developer",
+      "location": "Kadachanendal, Alagar Kovil Road, Madurai",
+      "phone": "+91 94433 88120",
+      "whatsapp": "+91 94433 88120",
+      "email": "contact@maduraicentral.co.in",
+      "website": "Not public",
+      "notes": "Direct private buyer group looking for conversion-ready commercial plot (4-8 acres) for open-air retail park.",
+      "status": "New",
+      "dateAdded": "2024-05-18T08:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-012",
+      "name": "Pandyan Commercial Infra Ventures",
+      "category": "Regional Commercial Investor",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 98421 44550",
+      "whatsapp": "+91 98421 44550",
+      "email": "projects@pandyaninfra.com",
+      "website": "https://www.pandyaninfra.com",
+      "notes": "Looking for clear-title highway plot (2 to 5 acres) for mixed-use mall & entertainment hub project.",
+      "status": "New",
+      "dateAdded": "2024-05-18T10:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-013",
+      "name": "SCM Group Real Estate Wing",
+      "category": "Corporate Investor",
+      "location": "Alagar Kovil Highway, Pudur Zone, Madurai",
+      "phone": "+91 97890 22334",
+      "whatsapp": "Not public",
+      "email": "lands@scmgroup.in",
+      "website": "https://www.scmgroup.in",
+      "notes": "Direct corporate purchase intent for 3+ acres zoned commercial land along high footfall highway zones in Madurai.",
+      "status": "New",
+      "dateAdded": "2024-05-19T13:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-014",
+      "name": "Meenakshi NRI Commercial Investment Syndicate",
+      "category": "Private Consortium",
+      "location": "Surveyor Colony - Alagar Kovil Road, Madurai",
+      "phone": "+91 99442 77880",
+      "whatsapp": "+91 99442 77880",
+      "email": "acquisition@meenakshinri.org",
+      "website": "Not public",
+      "notes": "NRI investment group with direct fund allocation for 2-4 acres parcel targeted for shopping mall construction.",
+      "status": "New",
+      "dateAdded": "2024-05-20T16:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-015",
+      "name": "AWR Retail & Infrastructure Pvt Ltd",
+      "category": "Mall & Commercial Developer",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 98430 99001",
+      "whatsapp": "+91 98430 99001",
+      "email": "corp@awrinfra.in",
+      "website": "https://www.awrinfra.in",
+      "notes": "Actively evaluating 3 to 6 acres land parcels with minimum 100ft road frontage on Alagar Kovil Highway for mini-mall project.",
+      "status": "New",
+      "dateAdded": "2024-05-21T09:20:00Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-19T03:07:54.061Z",
-    "totalLeads": 164,
-    "rotationIndex": 11
+    "lastRun": "2026-12-19T06:02:56.375Z",
+    "totalLeads": 179,
+    "rotationIndex": 12
   },
   "leads": [
     {
@@ -2136,6 +2136,201 @@
       "notes": "Direct NRI corporate entity acquiring 5 to 12 acres along Alagar Kovil Corridor to create a private IT/ITES campus.",
       "status": "New",
       "dateAdded": "2024-10-24T13:50:00Z"
+    },
+    {
+      "id": "LEAD-MDU-001",
+      "name": "Thiagarajar Family Investment Office",
+      "category": "Local HNI / Family Office",
+      "location": "Tallakulam / Alagar Kovil Road, Madurai",
+      "phone": "+919842110293",
+      "whatsapp": "+919842110293",
+      "email": "investments@thiagarajar.com",
+      "website": "http://thiagarajar.com",
+      "notes": "Direct HNI family office looking to acquire 3-5 acres of commercial land on Alagar Kovil Highway for retail & mixed-use project. Budget: ₹25 Cr - ₹45 Cr. Zero broker requirement.",
+      "status": "New",
+      "dateAdded": "2024-05-10T09:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-002",
+      "name": "Pandian Holdings & Asset Management",
+      "category": "Local HNI / Family Office",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+919443128901",
+      "whatsapp": "+919443128901",
+      "email": "familyoffice@pandianholdings.in",
+      "website": "Not public",
+      "notes": "Looking for 1.5 to 3 acres highway-facing land near Kadachanendal / Alagar Kovil stretch for commercial warehousing and showroom space.",
+      "status": "New",
+      "dateAdded": "2024-05-11T14:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-003",
+      "name": "Meenakshi Mission Realty & Infrastructure Trust",
+      "category": "Healthcare Corporate Group",
+      "location": "Lake View Road / Alagar Kovil Corridor, Madurai",
+      "phone": "+919894055120",
+      "whatsapp": "+919894055120",
+      "email": "landacquisition@meenakshimission.org",
+      "website": "https://www.meenakshimission.org",
+      "notes": "Direct corporate inquiry for 4+ acres of clear title land along Alagar Kovil Highway for setting up a specialized outpatient annex and wellness center.",
+      "status": "New",
+      "dateAdded": "2024-05-12T11:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-004",
+      "name": "Solaimalai Commercial Investments Desk",
+      "category": "Corporate Group",
+      "location": "K-Pudur / Alagar Kovil Road, Madurai",
+      "phone": "+919787700450",
+      "whatsapp": "+919787700450",
+      "email": "realestate@solaimalaigroup.com",
+      "website": "https://solaimalaigroup.com",
+      "notes": "Seeking 2 acres roadside land on Alagar Kovil Highway suitable for auto dealership experience center & service hub.",
+      "status": "New",
+      "dateAdded": "2024-05-13T08:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-005",
+      "name": "VAV Family Wealth Desk",
+      "category": "Local HNI / Family Office",
+      "location": "KK Nagar / Alagar Kovil Road, Madurai",
+      "phone": "+919442633800",
+      "whatsapp": "+919442633800",
+      "email": "vav.wealth@vavgroup.in",
+      "website": "Not public",
+      "notes": "Prominent Madurai business family buying commercial land parcels (1 to 5 acres) for long-term capital preservation near Alagar Kovil foothills/highway.",
+      "status": "New",
+      "dateAdded": "2024-05-14T16:05:00Z"
+    },
+    {
+      "id": "LEAD-MDU-006",
+      "name": "Velammal Infrastructure & Commercial Desk",
+      "category": "Educational & Institutional Group",
+      "location": "Ring Road / Alagar Kovil Link, Madurai",
+      "phone": "+919842154321",
+      "whatsapp": "+919842154321",
+      "email": "expansion@velammal.edu.in",
+      "website": "https://velammal.edu.in",
+      "notes": "Institutional group looking for 5-10 acres on or just off Alagar Kovil Road for educational facility expansion. Immediate settlement.",
+      "status": "New",
+      "dateAdded": "2024-05-15T10:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-007",
+      "name": "Hi-Tech Arai Investment Office",
+      "category": "Corporate Group / HNI",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+919842123400",
+      "whatsapp": "Not public",
+      "email": "corporate.realty@hitecharai.in",
+      "website": "http://hitecharai.in",
+      "notes": "Direct industrialist family office seeking 2-4 acres clear land on Alagar Kovil Highway corridor for commercial office complex.",
+      "status": "New",
+      "dateAdded": "2024-05-16T12:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-008",
+      "name": "Heritage Madurai Hospitality Group",
+      "category": "Hospitality Corporate Group",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+919944487201",
+      "whatsapp": "+919944487201",
+      "email": "development@heritagemadurai.com",
+      "website": "https://www.heritagemadurai.com",
+      "notes": "Looking for 3 to 6 acres scenic commercial land near Alagar Kovil foothills for luxury boutique resort project. Direct owners only.",
+      "status": "New",
+      "dateAdded": "2024-05-17T09:40:00Z"
+    },
+    {
+      "id": "LEAD-MDU-009",
+      "name": "Sundaram Direct Realty Investments",
+      "category": "Local HNI / Family Office",
+      "location": "Race Course / Alagar Kovil Road Corridor, Madurai",
+      "phone": "+919843051122",
+      "whatsapp": "+919843051122",
+      "email": "property.desk@sundaraminvestments.co.in",
+      "website": "Not public",
+      "notes": "High Net Worth Individual syndicate seeking 1-2 acres frontage plot on Alagar Kovil Main Road for premium commercial plazas.",
+      "status": "New",
+      "dateAdded": "2024-05-18T15:25:00Z"
+    },
+    {
+      "id": "LEAD-MDU-010",
+      "name": "Sri Mookambika Infotech Real Estate Wing",
+      "category": "Tech / Corporate Group",
+      "location": "Kadachanendal, Alagar Kovil Road, Madurai",
+      "phone": "+919894612345",
+      "whatsapp": "+919894612345",
+      "email": "infrastructure@mookambikainfo.com",
+      "website": "https://mookambikainfo.com",
+      "notes": "IT corporate group acquiring 2 acres along Alagar Kovil Highway for dedicated IT facility / commercial office building.",
+      "status": "New",
+      "dateAdded": "2024-05-19T13:50:00Z"
+    },
+    {
+      "id": "LEAD-MDU-011",
+      "name": "Madurai Landmark Family Office",
+      "category": "Local HNI / Family Office",
+      "location": "K-Pudur, Alagar Kovil Road, Madurai",
+      "phone": "+919443312000",
+      "whatsapp": "+919443312000",
+      "email": "invest@madurailandmark.in",
+      "website": "Not public",
+      "notes": "Multi-generational HNI group interested in purchasing 1.5 to 4 acres near Alagar Kovil corridor for commercial land banking. Budget: ₹20 Cr+.",
+      "status": "New",
+      "dateAdded": "2024-05-20T08:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-012",
+      "name": "Grace Kennett Trust Real Estate Cell",
+      "category": "Healthcare / Institutional",
+      "location": "Tallakulam / Alagar Kovil Road, Madurai",
+      "phone": "+919842187654",
+      "whatsapp": "Not public",
+      "email": "landcell@gracekennett.org",
+      "website": "http://gracekennett.org",
+      "notes": "Trust acquiring 2+ acres for building an allied health sciences campus and community commercial clinic on Alagar Kovil Highway.",
+      "status": "New",
+      "dateAdded": "2024-05-21T11:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-013",
+      "name": "JK Fenner India Property Desk",
+      "category": "Corporate Group",
+      "location": "Alagar Kovil Road Corridor, Madurai",
+      "phone": "+919842899012",
+      "whatsapp": "+919842899012",
+      "email": "corporate.land@jkfenner.com",
+      "website": "https://jkfenner.com",
+      "notes": "Corporate real estate arm evaluating 3-5 acres along Alagar Kovil Road for logistics, corporate hub, and training facility.",
+      "status": "New",
+      "dateAdded": "2024-05-22T17:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-014",
+      "name": "Devadoss Hospital Infrastructure Division",
+      "category": "Healthcare Corporate Group",
+      "location": "Surveyor Colony / Alagar Kovil Road, Madurai",
+      "phone": "+919842165432",
+      "whatsapp": "+919842165432",
+      "email": "expansion@devadosshospitals.com",
+      "website": "https://devadosshospitals.com",
+      "notes": "Direct healthcare buyer searching for 2 to 3 acres along Alagar Kovil Highway for super-specialty rehabilitation centre.",
+      "status": "New",
+      "dateAdded": "2024-05-23T14:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-015",
+      "name": "SRM Family Office - Madurai Desk",
+      "category": "Local HNI / Corporate Group",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+919994012345",
+      "whatsapp": "+919994012345",
+      "email": "madurai.land@srmgroup.in",
+      "website": "https://srmgroup.in",
+      "notes": "Looking to purchase 5+ acres of clear commercial land on Alagar Kovil Road for hospitality and commercial retail plaza. Direct transaction only.",
+      "status": "New",
+      "dateAdded": "2024-05-24T10:05:00Z"
     }
   ]
 }

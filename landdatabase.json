@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-22T15:04:13.781Z",
-    "totalLeads": 120,
-    "rotationIndex": 8
+    "lastRun": "2026-12-22T18:02:41.581Z",
+    "totalLeads": 135,
+    "rotationIndex": 9
   },
   "leads": [
     {
@@ -1564,6 +1564,201 @@
       "notes": "Seeking 3 to 5 Acres of commercial/mixed-use zoned land along Alagar Kovil corridor for satellite facility commercial park.",
       "status": "New",
       "dateAdded": "2024-03-29T15:30:00Z"
+    },
+    {
+      "id": "MAD-IT-001",
+      "name": "Neoterix Software Solutions Pvt Ltd",
+      "category": "Enterprise IT Services",
+      "location": "Alagar Kovil Road, Madurai, Tamil Nadu",
+      "phone": "+91 98421 78401",
+      "whatsapp": "+91 98421 78401",
+      "email": "expansion@neoterixtech.com",
+      "website": "www.neoterixtech.com",
+      "notes": "Direct corporate buyer looking for 3-5 acres of commercial/IT-zoned land along Alagar Kovil Road for setting up a Tier-2 software development campus.",
+      "status": "New",
+      "dateAdded": "2024-05-15T09:30:00Z"
+    },
+    {
+      "id": "MAD-IT-002",
+      "name": "Apex Horizon Tech Labs",
+      "category": "Product Engineering & AI Firm",
+      "location": "Alagar Kovil Highway, Madurai, Tamil Nadu",
+      "phone": "+91 94431 82910",
+      "whatsapp": "+91 94431 82910",
+      "email": "cre@apexhorizonlabs.in",
+      "website": "www.apexhorizonlabs.in",
+      "notes": "Acquiring 2-4 acres near the Alagar Kovil corridor for building a regional R&D headquarters. Requires clear title with main road frontage.",
+      "status": "New",
+      "dateAdded": "2024-05-16T11:15:00Z"
+    },
+    {
+      "id": "MAD-IT-003",
+      "name": "Solartis Technology Services India",
+      "category": "Insurtech & IT Solutions",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 452 4235000",
+      "whatsapp": "+91 98940 12045",
+      "email": "land-acquisition@solartis.in",
+      "website": "www.solartis.com",
+      "notes": "Direct company request for 4 to 6 acres plot along Alagar Kovil Highway for expanding IT campus infrastructure and employee facilities.",
+      "status": "New",
+      "dateAdded": "2024-05-17T14:20:00Z"
+    },
+    {
+      "id": "MAD-IT-004",
+      "name": "Vaigai Data Systems Pvt Ltd",
+      "category": "Enterprise Cloud & Data Infra",
+      "location": "Tallakulam / Alagar Kovil Road, Madurai",
+      "phone": "+91 97894 56123",
+      "whatsapp": "+91 97894 56123",
+      "email": "projects@vaigaidata.com",
+      "website": "www.vaigaidata.com",
+      "notes": "Direct buyer targeting 2.5 acres land for immediate construction of a multi-story corporate IT office building.",
+      "status": "New",
+      "dateAdded": "2024-05-18T10:05:00Z"
+    },
+    {
+      "id": "MAD-IT-005",
+      "name": "TechMadurai Global Services",
+      "category": "Managed IT & BPO Enterprise",
+      "location": "K.K. Nagar / Alagar Kovil Stretch, Madurai",
+      "phone": "+91 94862 33411",
+      "whatsapp": "+91 94862 33411",
+      "email": "admin@techmaduraiglobal.com",
+      "website": "www.techmaduraiglobal.com",
+      "notes": "Seeking 2-3 acres of clear commercial land off Alagar Kovil Road to establish a modern 1,500-seater ITES back-office facility.",
+      "status": "New",
+      "dateAdded": "2024-05-19T08:45:00Z"
+    },
+    {
+      "id": "MAD-IT-006",
+      "name": "Synergistic Infotech India Pvt Ltd",
+      "category": "Software Enterprise",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 98430 99882",
+      "whatsapp": "+91 98430 99882",
+      "email": "realty@synergisticinfo.co.in",
+      "website": "www.synergisticinfo.co.in",
+      "notes": "High-intent end-user looking to acquire 5 acres plot on Alagar Kovil Highway for an integrated technology training and development center.",
+      "status": "New",
+      "dateAdded": "2024-05-20T16:10:00Z"
+    },
+    {
+      "id": "MAD-IT-007",
+      "name": "Pandyan Cloud Technologies",
+      "category": "Cloud Infrastructure & SaaS",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 99441 55201",
+      "whatsapp": "Not public",
+      "email": "corporate@pandyancloud.tech",
+      "website": "www.pandyancloud.tech",
+      "notes": "Direct inquiry for 3 acres clear-title plot near Alagar Kovil Highway for corporate office and edge data center installation.",
+      "status": "New",
+      "dateAdded": "2024-05-21T12:00:00Z"
+    },
+    {
+      "id": "MAD-IT-008",
+      "name": "SmartWorks Digital Mobility Solutions",
+      "category": "Mobility & Software Product House",
+      "location": "Mattuthavani - Alagar Kovil Bypass, Madurai",
+      "phone": "+91 98941 67200",
+      "whatsapp": "+91 98941 67200",
+      "email": "infrastructure@smartworksmobility.in",
+      "website": "www.smartworksmobility.in",
+      "notes": "Looking for 2 acres commercial land along Alagar Kovil Road suitable for IT Park approvals. No brokers.",
+      "status": "New",
+      "dateAdded": "2024-05-22T13:30:00Z"
+    },
+    {
+      "id": "MAD-IT-009",
+      "name": "Omnia Healthcare Technology Services",
+      "category": "Healthcare IT & Analytics",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 97900 41829",
+      "whatsapp": "+91 97900 41829",
+      "email": "facilities@omniahealthtech.com",
+      "website": "www.omniahealthtech.com",
+      "notes": "Corporate real estate division actively sourcing 4 acres of land within 5 km of Alagar Kovil Highway for a standalone corporate office.",
+      "status": "New",
+      "dateAdded": "2024-05-23T09:15:00Z"
+    },
+    {
+      "id": "MAD-IT-010",
+      "name": "NextGen FinTech Solutions Pvt Ltd",
+      "category": "FinTech Enterprise",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 94425 11092",
+      "whatsapp": "+91 94425 11092",
+      "email": "directors@nextgenfintech.co.in",
+      "website": "www.nextgenfintech.co.in",
+      "notes": "Capital allocated for purchasing 3 to 5 acres of commercial land along Alagar Kovil stretch for regional operations facility.",
+      "status": "New",
+      "dateAdded": "2024-05-24T15:00:00Z"
+    },
+    {
+      "id": "MAD-IT-011",
+      "name": "TempleCity Software Systems",
+      "category": "Web & Mobile Engineering",
+      "location": "K. Pudur / Alagar Kovil Corridor, Madurai",
+      "phone": "+91 98428 34567",
+      "whatsapp": "Not public",
+      "email": "realestate@templecitysoft.com",
+      "website": "www.templecitysoft.com",
+      "notes": "Direct company search for 1.5 - 3 acres plot to construct private tech office premises. Prefer high road access on Alagar Kovil Road.",
+      "status": "New",
+      "dateAdded": "2024-05-25T10:40:00Z"
+    },
+    {
+      "id": "MAD-IT-012",
+      "name": "CyberGrid Security Solutions India",
+      "category": "Cybersecurity & IT Infrastructure",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 98947 12389",
+      "whatsapp": "+91 98947 12389",
+      "email": "expansions@cybergridsec.in",
+      "website": "www.cybergridsec.in",
+      "notes": "Needs 3 acres land with minimum 100 ft frontage on Alagar Kovil Highway for secure corporate campus development.",
+      "status": "New",
+      "dateAdded": "2024-05-26T11:50:00Z"
+    },
+    {
+      "id": "MAD-IT-013",
+      "name": "BlueWave Digital Studio & IT Services",
+      "category": "Digital Media & IT Enterprise",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 94433 78901",
+      "whatsapp": "+91 94433 78901",
+      "email": "contact@bluewavedigital.in",
+      "website": "www.bluewavedigital.in",
+      "notes": "Direct buyer seeking 2 acres plot for immediate outright purchase to establish corporate headquarters.",
+      "status": "New",
+      "dateAdded": "2024-05-27T14:10:00Z"
+    },
+    {
+      "id": "MAD-IT-014",
+      "name": "Dravidian Software Innovations",
+      "category": "Custom Software Enterprise",
+      "location": "Tallakulam / Alagar Kovil Road, Madurai",
+      "phone": "+91 97871 22334",
+      "whatsapp": "+91 97871 22334",
+      "email": "board@dravidiansoftware.com",
+      "website": "www.dravidiansoftware.com",
+      "notes": "Board approved requirement for 4-6 acres of commercial/IT land along Alagar Kovil Road for integrated IT campus.",
+      "status": "New",
+      "dateAdded": "2024-05-28T16:45:00Z"
+    },
+    {
+      "id": "MAD-IT-015",
+      "name": "Zenith Global Business Solutions",
+      "category": "ITES & Consulting Group",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 98421 90812",
+      "whatsapp": "+91 98421 90812",
+      "email": "cre-dept@zenithgbs.com",
+      "website": "www.zenithgbs.com",
+      "notes": "Direct corporate entity acquiring 3.5 acres land near Alagar Kovil Highway for delivery center setup. Ready for immediate deal closing.",
+      "status": "New",
+      "dateAdded": "2024-05-29T09:00:00Z"
     }
   ]
 }

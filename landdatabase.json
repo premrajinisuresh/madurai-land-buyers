@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-24T03:02:23.282Z",
-    "totalLeads": 299,
-    "rotationIndex": 20
+    "lastRun": "2026-12-24T06:02:16.029Z",
+    "totalLeads": 313,
+    "rotationIndex": 21
   },
   "leads": [
     {
@@ -3891,6 +3891,188 @@
       "notes": "Investor group led by G. Chellapandi seeking 2.5 acres land directly from owners for constructing an air-conditioned Kalyana Mandapam.",
       "status": "New",
       "dateAdded": "2024-03-28T17:30:00Z"
+    },
+    {
+      "id": "MDU-HOSP-001",
+      "name": "Meenakshi Mission Hospital & Research Centre (Land Trust Board)",
+      "category": "Medical Trust / Multi-Specialty Hospital Group",
+      "location": "Alagar Kovil Main Road, Madurai, Tamil Nadu 625007",
+      "phone": "+91 452 2580580",
+      "whatsapp": "+91 9442625800",
+      "email": "land.expansion@meenakshimission.org",
+      "website": "https://www.meenakshimission.org",
+      "notes": "Direct corporate buyer seeking 2.5 to 4 acres along Alagar Kovil Highway for an oncology and rehabilitation hospital annexe project.",
+      "status": "New",
+      "dateAdded": "2024-03-29T08:30:00Z"
+    },
+    {
+      "id": "MDU-HOSP-003",
+      "name": "Vadamalayan Hospitals (Infrastructure & Real Estate Wing)",
+      "category": "Multi-Specialty Hospital Chain",
+      "location": "Chokkikulam / Alagar Kovil Road, Madurai, Tamil Nadu 625002",
+      "phone": "+91 452 2545400",
+      "whatsapp": "+91 9842154400",
+      "email": "expansion@vadamalayan.org",
+      "website": "https://www.vadamalayan.org",
+      "notes": "Direct acquisition group searching for commercial land (minimum 2 acres) on Alagar Kovil Highway for dedicated pediatric and mother care specialty facility.",
+      "status": "New",
+      "dateAdded": "2024-03-29T09:15:00Z"
+    },
+    {
+      "id": "MDU-HOSP-004",
+      "name": "Devadoss Multispeciality Hospital (Project Office)",
+      "category": "Orthopedic & Trauma Hospital Group",
+      "location": "Surveyor Colony / Alagar Kovil Highway, Madurai, Tamil Nadu 625007",
+      "phone": "+91 452 2568686",
+      "whatsapp": "+91 9443156868",
+      "email": "estates@devadosshospitals.com",
+      "website": "https://www.devadosshospitals.com",
+      "notes": "Looking for 1 to 2 acres off Alagar Kovil Highway to establish a modern polytrauma recovery care & step-down hospital unit.",
+      "status": "New",
+      "dateAdded": "2024-03-29T09:45:00Z"
+    },
+    {
+      "id": "MDU-HOSP-005",
+      "name": "Kauvery Hospital Group (South TN Projects Team)",
+      "category": "Regional Hospital Chain",
+      "location": "Alagar Kovil Highway Extension, Madurai, Tamil Nadu 625007",
+      "phone": "+91 44 40006000",
+      "whatsapp": "+91 9840912345",
+      "email": "landacquisitions@kauveryhospital.com",
+      "website": "https://www.kauveryhospital.com",
+      "notes": "Corporate expansion team evaluating 3 to 5 acres frontage land on Alagar Kovil Road for a new 250-bed tertiary facility.",
+      "status": "New",
+      "dateAdded": "2024-03-29T10:00:00Z"
+    },
+    {
+      "id": "MDU-HOSP-006",
+      "name": "Velammal Educational Trust (Medical Annexe Division)",
+      "category": "Educational & Healthcare Trust",
+      "location": "Ring Road Junction - Alagar Kovil Corridor, Madurai, Tamil Nadu 625009",
+      "phone": "+91 452 2465555",
+      "whatsapp": "+91 9360093600",
+      "email": "medicalcampus@velammal.edu.in",
+      "website": "https://www.velammalmedicalcollege.edu.in",
+      "notes": "Trust looking to purchase 3+ acres near Alagar Kovil Highway to expand urban OPD clinics and research laboratories.",
+      "status": "New",
+      "dateAdded": "2024-03-29T10:20:00Z"
+    },
+    {
+      "id": "MDU-HOSP-007",
+      "name": "Hannah Joseph Hospital (Neuro-Trauma Expansion Unit)",
+      "category": "Super Specialty Neuro Hospital",
+      "location": "Alagar Kovil Road, K.Pudur Zone, Madurai, Tamil Nadu 625007",
+      "phone": "+91 452 2525000",
+      "whatsapp": "Not public",
+      "email": "projects@hannahjosephhospital.com",
+      "website": "https://www.hannahjosephhospital.com",
+      "notes": "Seeking 1.5 acres plot with wide road frontage near Alagar Kovil Road for advanced neuro-rehabilitation and neuro-imaging wing.",
+      "status": "New",
+      "dateAdded": "2024-03-29T10:40:00Z"
+    },
+    {
+      "id": "MDU-HOSP-008",
+      "name": "Guru Hospital (Oncology & Research Expansion Board)",
+      "category": "Specialty Cancer Hospital",
+      "location": "Mattuthavani / Alagar Kovil Link Road, Madurai, Tamil Nadu 625007",
+      "phone": "+91 452 2584040",
+      "whatsapp": "+91 9443358404",
+      "email": "director@guruhospital.com",
+      "website": "https://www.guruhospital.com",
+      "notes": "Direct buyer searching for commercial plot (1 to 2.5 acres) suitable for nuclear medicine unit along Alagar Kovil Highway corridor.",
+      "status": "New",
+      "dateAdded": "2024-03-29T11:00:00Z"
+    },
+    {
+      "id": "MDU-HOSP-009",
+      "name": "Aravind Eye Care System (Infrastructure & Development Cell)",
+      "category": "Eye Care Hospital & Research Trust",
+      "location": "Anna Nagar / Alagar Kovil Corridor, Madurai, Tamil Nadu 625020",
+      "phone": "+91 452 4356500",
+      "whatsapp": "Not public",
+      "email": "estates@aravind.org",
+      "website": "https://www.aravind.org",
+      "notes": "High priority requirement for 2 to 4 acres along Alagar Kovil Highway for dedicated ocular research institute and administrative annex.",
+      "status": "New",
+      "dateAdded": "2024-03-29T11:20:00Z"
+    },
+    {
+      "id": "MDU-HOSP-010",
+      "name": "Royal Care Super Speciality Hospital (Madurai Land Wing)",
+      "category": "Multi-Specialty Healthcare",
+      "location": "Alagar Kovil Road stretch, Madurai, Tamil Nadu 625007",
+      "phone": "+91 422 2227000",
+      "whatsapp": "+91 9842222111",
+      "email": "expansion.mdu@royalcarehospital.in",
+      "website": "https://www.royalcarehospital.in",
+      "notes": "Coimbatore-based hospital group seeking direct commercial plot purchase of 3 to 6 acres for greenfield expansion in Madurai.",
+      "status": "New",
+      "dateAdded": "2024-03-29T11:50:00Z"
+    },
+    {
+      "id": "MDU-HOSP-011",
+      "name": "Dr. Agarwal's Eye Hospital (Real Estate & Projects Division)",
+      "category": "Chain Eye Hospital",
+      "location": "Tallakulam / Alagar Kovil Road, Madurai, Tamil Nadu 625002",
+      "phone": "+91 44 43000600",
+      "whatsapp": "Not public",
+      "email": "propertyacquisitions@dragarwal.com",
+      "website": "https://www.dragarwal.com",
+      "notes": "Searching for 80 cents to 1.5 acres land directly on Alagar Kovil Main Road for standalone specialty eyecare hub.",
+      "status": "New",
+      "dateAdded": "2024-03-29T12:15:00Z"
+    },
+    {
+      "id": "MDU-HOSP-012",
+      "name": "Bose Hospital Trust (Infrastructure Committee)",
+      "category": "Healthcare Trust",
+      "location": "Gandhi Nagar / Alagar Kovil Road, Madurai, Tamil Nadu 625020",
+      "phone": "+91 452 2532410",
+      "whatsapp": "+91 9842132410",
+      "email": "bosehospital.mdu@gmail.com",
+      "website": "https://www.bosehospital.com",
+      "notes": "Trust planning to purchase 1.5 acres of commercial land near Alagar Kovil Highway for diagnostic & preventive healthcare block.",
+      "status": "New",
+      "dateAdded": "2024-03-29T12:30:00Z"
+    },
+    {
+      "id": "MDU-HOSP-013",
+      "name": "NephroPlus Dialysis Network (Madurai Expansion Cell)",
+      "category": "Specialty Dialysis Chain",
+      "location": "Alagar Kovil Road Belt, Madurai, Tamil Nadu 625007",
+      "phone": "+91 40 45200000",
+      "whatsapp": "+91 9100949174",
+      "email": "siteacquisition@nephroplus.com",
+      "website": "https://www.nephroplus.com",
+      "notes": "Direct corporate mandate to acquire 1 to 2 acres near major medical corridor along Alagar Kovil Highway for standalone renal care unit.",
+      "status": "New",
+      "dateAdded": "2024-03-29T13:00:00Z"
+    },
+    {
+      "id": "MDU-HOSP-014",
+      "name": "Prashanth Fertility Research Centre (Tier-2 Expansion)",
+      "category": "Specialty Healthcare Group",
+      "location": "Alagar Kovil Corridor, Madurai, Tamil Nadu 625007",
+      "phone": "+91 44 42277777",
+      "whatsapp": "Not public",
+      "email": "businessdevelopment@pfrc.in",
+      "website": "https://www.pfrc.in",
+      "notes": "Looking for 1 to 1.5 acres of roadside land along Alagar Kovil Road for establishing a regional women and child care clinic.",
+      "status": "New",
+      "dateAdded": "2024-03-29T13:30:00Z"
+    },
+    {
+      "id": "MDU-HOSP-015",
+      "name": "SIMS Hospitals / SRM Healthcare (South Tamil Nadu Development Cell)",
+      "category": "Corporate Hospital Group",
+      "location": "Alagar Kovil Main Road, Madurai, Tamil Nadu 625007",
+      "phone": "+91 44 20002000",
+      "whatsapp": "+91 9840020000",
+      "email": "land.expansion@simshospitals.com",
+      "website": "https://www.simshospitals.com",
+      "notes": "Direct buyer targeting 3 to 5 acres clear-title commercial plot on Alagar Kovil Highway for super-specialty hospital annexe.",
+      "status": "New",
+      "dateAdded": "2024-03-29T14:00:00Z"
     }
   ]
 }

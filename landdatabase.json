@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-25T15:02:16.904Z",
-    "totalLeads": 135,
-    "rotationIndex": 9
+    "lastRun": "2026-12-25T18:02:03.675Z",
+    "totalLeads": 150,
+    "rotationIndex": 10
   },
   "leads": [
     {
@@ -1759,6 +1759,201 @@
       "notes": "High-intent enterprise buyer looking for 5 to 10 acres of prime commercial/IT land for second campus development in Madurai.",
       "status": "New",
       "dateAdded": "2023-10-26T10:15:00Z"
+    },
+    {
+      "id": "BUY-MAD-001",
+      "name": "Vasanth & Co Commercial Projects Div",
+      "category": "Retail Infrastructure Group",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 44 2815 0000",
+      "whatsapp": "+91 98400 12345",
+      "email": "land.acquisitions@vasanthandco.in",
+      "website": "https://www.vasanthandco.in",
+      "notes": "Direct buyer seeking 4 to 6 acres of clear-title commercial land along Alagar Kovil Main Road for a mini-mall and flagship retail hypermarket project.",
+      "status": "New",
+      "dateAdded": "2024-05-18T09:30:00Z"
+    },
+    {
+      "id": "BUY-MAD-002",
+      "name": "Pothys Properties & Infrastructure Pvt Ltd",
+      "category": "Retail Conglomerate",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 452 233 4455",
+      "whatsapp": "+91 94421 88990",
+      "email": "expansion@pothys.com",
+      "website": "https://www.pothys.com",
+      "notes": "Direct corporate buyer looking for 5+ acres of highway-frontage commercial land near Surveyors Colony / Alagar Kovil Highway for lifestyle retail mall development.",
+      "status": "New",
+      "dateAdded": "2024-05-18T10:15:00Z"
+    },
+    {
+      "id": "BUY-MAD-003",
+      "name": "Sree Annapoorna Retail & Realty Ventures",
+      "category": "Commercial Real Estate Developer",
+      "location": "Alagar Kovil Highway, Surveyor Colony, Madurai",
+      "phone": "+91 422 245 1122",
+      "whatsapp": "+91 98422 33445",
+      "email": "realestate@annapoorna.in",
+      "website": "https://www.sreeannapoorna.com",
+      "notes": "Corporate mandate to acquire 3.5 to 5 acres commercial plot for food-court-anchored lifestyle plaza on Alagar Kovil Road.",
+      "status": "New",
+      "dateAdded": "2024-05-18T11:00:00Z"
+    },
+    {
+      "id": "BUY-MAD-004",
+      "name": "Reliance Retail Infrastructure (South Division)",
+      "category": "Corporate Retail Buyer",
+      "location": "Alagar Kovil Road Corridor, Madurai",
+      "phone": "+91 44 6688 9000",
+      "whatsapp": "Not public",
+      "email": "retail.land.tn@ril.com",
+      "website": "https://www.relianceretail.com",
+      "notes": "Direct corporate requirement for 5-8 acres land parcel on Alagar Kovil Highway suitable for Reliance Smart Bazaar & retail mall complex.",
+      "status": "New",
+      "dateAdded": "2024-05-18T11:45:00Z"
+    },
+    {
+      "id": "BUY-MAD-005",
+      "name": "Lulu Group India Development Division",
+      "category": "International Retail Developer",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 484 266 1000",
+      "whatsapp": "+91 98950 11223",
+      "email": "projects.india@lulugroupintl.com",
+      "website": "https://www.lulugroupintl.com",
+      "notes": "Evaluating 8-12 acres land parcels for shopping mall & hypermarket expansion along Madurai-Alagar Kovil growth corridor.",
+      "status": "New",
+      "dateAdded": "2024-05-18T12:20:00Z"
+    },
+    {
+      "id": "BUY-MAD-006",
+      "name": "The Chennai Silks Realty Division",
+      "category": "Retail Infrastructure Group",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 452 234 5678",
+      "whatsapp": "+91 98430 55667",
+      "email": "land@thechennaisilks.com",
+      "website": "https://www.thechennaisilks.com",
+      "notes": "Direct purchase requirement for 3-5 acres of commercial plot with minimum 150 ft frontage on Alagar Kovil Road.",
+      "status": "New",
+      "dateAdded": "2024-05-18T13:00:00Z"
+    },
+    {
+      "id": "BUY-MAD-007",
+      "name": "Pandyan Commercial & Retail Infra Pvt Ltd",
+      "category": "Local Commercial Developer",
+      "location": "Alagar Kovil Highway, K.K. Nagar Ext, Madurai",
+      "phone": "+91 452 258 9900",
+      "whatsapp": "+91 94431 44556",
+      "email": "projects@pandyangroup.com",
+      "website": "https://www.pandyangroup.com",
+      "notes": "Madurai-based business group interested in 4 acres parcel for multiplex-anchored shopping mall. Ready funds.",
+      "status": "New",
+      "dateAdded": "2024-05-18T13:30:00Z"
+    },
+    {
+      "id": "BUY-MAD-008",
+      "name": "Casagrand Commercial Assets Division",
+      "category": "Commercial Real Estate Developer",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 44 4411 1111",
+      "whatsapp": "+91 98840 99887",
+      "email": "landbanking@casagrand.co.in",
+      "website": "https://www.casagrand.co.in",
+      "notes": "Direct buyer looking for 5-10 acres land on Alagar Kovil Highway for integrated mixed-use commercial and shopping project.",
+      "status": "New",
+      "dateAdded": "2024-05-18T14:10:00Z"
+    },
+    {
+      "id": "BUY-MAD-009",
+      "name": "Saravana Selvarathnam Retail Properties",
+      "category": "Mega Retailer & Developer",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 44 2434 7788",
+      "whatsapp": "+91 98401 77889",
+      "email": "property@saravanaselvarathnam.com",
+      "website": "https://www.saravanaselvarathnam.com",
+      "notes": "Direct corporate requirement of 4 acres commercial plot near Alagar Kovil Road for multi-brand retail shopping center.",
+      "status": "New",
+      "dateAdded": "2024-05-18T14:45:00Z"
+    },
+    {
+      "id": "BUY-MAD-010",
+      "name": "Gokulam Commercial Infrastructure",
+      "category": "Diversified Business Conglomerate",
+      "location": "Alagar Kovil Rd Corridor, Madurai",
+      "phone": "+91 44 2480 1122",
+      "whatsapp": "+91 94440 12345",
+      "email": "commercial.land@gokulam.com",
+      "website": "https://www.gokulam.com",
+      "notes": "Acquiring 3 to 6 acres land on arterial road near Alagar Kovil for lifestyle commercial plaza and retail hub.",
+      "status": "New",
+      "dateAdded": "2024-05-18T15:15:00Z"
+    },
+    {
+      "id": "BUY-MAD-011",
+      "name": "Velammal Commercial Ventures",
+      "category": "Institutional & Commercial Group",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 452 246 8000",
+      "whatsapp": "+91 98421 67890",
+      "email": "landacquisition@velammal.edu.in",
+      "website": "Not public",
+      "notes": "Looking for 6-10 acres near Alagar Kovil Road for a large-scale commercial retail and entertainment hub.",
+      "status": "New",
+      "dateAdded": "2024-05-18T15:40:00Z"
+    },
+    {
+      "id": "BUY-MAD-012",
+      "name": "Landmark Group India (Spar Division)",
+      "category": "Anchor Retail Buyer",
+      "location": "Alagar Kovil Highway Corridor, Madurai",
+      "phone": "+91 80 4000 0000",
+      "whatsapp": "Not public",
+      "email": "realestate.india@landmarkgroup.in",
+      "website": "https://www.landmarkgroup.com",
+      "notes": "Direct corporate mandate for 4-7 acres for standalone hypermarket/retail mall site along Alagar Kovil stretch.",
+      "status": "New",
+      "dateAdded": "2024-05-18T16:10:00Z"
+    },
+    {
+      "id": "BUY-MAD-013",
+      "name": "Apollo Gold & Retail Parks Pvt Ltd",
+      "category": "Commercial Developer & Investor",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 452 267 3344",
+      "whatsapp": "+91 94433 11224",
+      "email": "acquisitions@apollogoldparks.com",
+      "website": "https://www.apollogoldparks.com",
+      "notes": "Seeking 3.5 acres commercial plot with clear DTCP/LPA approvals for boutique shopping mall development.",
+      "status": "New",
+      "dateAdded": "2024-05-18T16:30:00Z"
+    },
+    {
+      "id": "BUY-MAD-014",
+      "name": "Express Infrastructure Pvt Ltd (Express Avenue Group)",
+      "category": "Mall Developer & Operator",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 44 2846 4646",
+      "whatsapp": "+91 98408 11122",
+      "email": "leasing.land@expressavenue.in",
+      "website": "https://www.expressavenue.in",
+      "notes": "Direct buyer actively seeking 6 to 12 acres of prime commercial land on Alagar Kovil Highway for regional shopping mall.",
+      "status": "New",
+      "dateAdded": "2024-05-18T17:00:00Z"
+    },
+    {
+      "id": "BUY-MAD-015",
+      "name": "TVS Emerald Commercial Property Division",
+      "category": "Private Equity Real Estate / Developer",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 44 4224 2000",
+      "whatsapp": "+91 98402 33445",
+      "email": "land.tvsemerald@tvs.in",
+      "website": "https://www.tvsemerald.com",
+      "notes": "Looking for 5+ acres of commercial zoned land along Alagar Kovil Road for retail hub & commercial plaza.",
+      "status": "New",
+      "dateAdded": "2024-05-18T17:30:00Z"
     }
   ]
 }

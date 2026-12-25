@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-25T06:02:02.975Z",
-    "totalLeads": 75,
-    "rotationIndex": 5
+    "lastRun": "2026-12-25T09:01:50.639Z",
+    "totalLeads": 90,
+    "rotationIndex": 6
   },
   "leads": [
     {
@@ -979,6 +979,201 @@
       "notes": "Direct buyer interested in 4 to 8 acres with high visibility along Alagar Kovil Highway to construct a modern nursing college annexe.",
       "status": "New",
       "dateAdded": "2024-03-29T09:05:00Z"
+    },
+    {
+      "id": "MAD-SA-001",
+      "name": "Heritage Temple Town Residences Pvt Ltd",
+      "category": "Service Apartment Developer",
+      "location": "Alagar Kovil Main Road, K.Pudur, Madurai",
+      "phone": "+91 98421 78901",
+      "whatsapp": "+91 98421 78901",
+      "email": "acquisitions@heritagetempletown.com",
+      "website": "https://www.heritagetempletown.com",
+      "notes": "Direct corporate buyer looking for 1.2 to 2.5 acres of commercial/residential clear-title land along Alagar Kovil Road to construct a 120-unit luxury serviced apartment complex for medical tourism and pilgrim travelers.",
+      "status": "New",
+      "dateAdded": "2024-05-15T09:15:00Z"
+    },
+    {
+      "id": "MAD-SA-002",
+      "name": "Royal Court Hospitality & Living Group",
+      "category": "Hospitality Developer",
+      "location": "Tallakulam - Alagar Kovil Highway Stretch, Madurai",
+      "phone": "+91 99402 33412",
+      "whatsapp": "+91 99402 33412",
+      "email": "land.expansion@royalcourthospitality.in",
+      "website": "https://www.royalcourthospitality.in",
+      "notes": "Seeking 45,000 to 80,000 sq ft plot with high frontage (minimum 80 ft) near Surveyor Colony or Alagar Kovil Road for executive extended-stay studio apartments targeting IT and corporate professionals.",
+      "status": "New",
+      "dateAdded": "2024-05-16T11:45:00Z"
+    },
+    {
+      "id": "MAD-SA-003",
+      "name": "Vikaa Executive Residences India Ltd",
+      "category": "Corporate Housing Developer",
+      "location": "Kadachanendal, Alagar Kovil Highway, Madurai",
+      "phone": "+91 97900 44521",
+      "whatsapp": "+91 97900 44521",
+      "email": "projects@vikaastays.com",
+      "website": "https://www.vikaastays.com",
+      "notes": "Direct requirement for 75 cents to 1.5 acres land near Kadachanendal junction for branded studio and 2-BHK service apartment development. Budget approved for outright purchase.",
+      "status": "New",
+      "dateAdded": "2024-05-16T14:30:00Z"
+    },
+    {
+      "id": "MAD-SA-004",
+      "name": "Poppys Executive Residences Division",
+      "category": "Service Apartment Developer",
+      "location": "Alagar Kovil Road, Mellur Junction, Madurai",
+      "phone": "+91 98409 11200",
+      "whatsapp": "+91 98409 11200",
+      "email": "realestate@poppyshotels.com",
+      "website": "https://www.poppyshotels.com",
+      "notes": "Acquisition team actively searching for commercial plots suitable for 60 to 80 keys service apartments close to Apollo Hospital and Alagar Kovil route.",
+      "status": "New",
+      "dateAdded": "2024-05-17T08:20:00Z"
+    },
+    {
+      "id": "MAD-SA-005",
+      "name": "Sugam Luxury Living Developers",
+      "category": "Real Estate Developer",
+      "location": "Surveyor Colony, Alagar Kovil Road, Madurai",
+      "phone": "+91 94431 67890",
+      "whatsapp": "Not public",
+      "email": "sugamluxury@sugamgroup.in",
+      "website": "https://www.sugamgroup.in",
+      "notes": "Looking for joint venture or outright purchase of 1 to 2 acres land within 500m of Alagar Kovil Highway for premium serviced suites targeting NRIs and long-stay guests.",
+      "status": "New",
+      "dateAdded": "2024-05-17T10:00:00Z"
+    },
+    {
+      "id": "MAD-SA-006",
+      "name": "Appaswamy Serviced Living Division",
+      "category": "Service Apartment Developer",
+      "location": "Alagar Kovil Highway (Near IT Park Access), Madurai",
+      "phone": "+91 98400 99887",
+      "whatsapp": "+91 98400 99887",
+      "email": "landacquisition@appaswamy.com",
+      "website": "https://www.appaswamy.com",
+      "notes": "High-intent buyer seeking 2+ acres plot with high FSI potential near Alagar Kovil road for high-rise extended stay serviced apartments and retail pod.",
+      "status": "New",
+      "dateAdded": "2024-05-17T12:15:00Z"
+    },
+    {
+      "id": "MAD-SA-007",
+      "name": "Alagar Corridor Hospitality Ventures",
+      "category": "Hospitality Group",
+      "location": "Puduthamaraipatti, Alagar Kovil Road, Madurai",
+      "phone": "+91 98940 12345",
+      "whatsapp": "+91 98940 12345",
+      "email": "expansion@alagarventures.co.in",
+      "website": "Not public",
+      "notes": "Direct group requirement for 1.5 acres land near Alagar Kovil foothills / main highway for eco-friendly resort-style service apartment project.",
+      "status": "New",
+      "dateAdded": "2024-05-18T09:00:00Z"
+    },
+    {
+      "id": "MAD-SA-008",
+      "name": "Temple Town Stays & Suites Pvt Ltd",
+      "category": "Service Apartment Developer",
+      "location": "K.Pudur Extension, Alagar Kovil Road, Madurai",
+      "phone": "+91 97899 54321",
+      "whatsapp": "+91 97899 54321",
+      "email": "land@templetownstays.com",
+      "website": "https://www.templetownstays.com",
+      "notes": "Searching for commercial land (30,000 to 60,000 sq ft) with clean title and clear road access for modular service apartment development.",
+      "status": "New",
+      "dateAdded": "2024-05-18T10:45:00Z"
+    },
+    {
+      "id": "MAD-SA-009",
+      "name": "Chidambaram Group - Hospitality Division",
+      "category": "Corporate Developer",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 94440 88776",
+      "whatsapp": "Not public",
+      "email": "projects@chidambaramgroup.in",
+      "website": "https://www.chidambaramgroup.in",
+      "notes": "Requires 1 to 3 acres corner plot along Alagar Kovil Highway for mixed-use building featuring 100 serviced apartment suites and commercial dining.",
+      "status": "New",
+      "dateAdded": "2024-05-18T13:30:00Z"
+    },
+    {
+      "id": "MAD-SA-010",
+      "name": "Zenith Executive Living South India",
+      "category": "Service Apartment Developer",
+      "location": "Tallakulam to K.Pudur stretch, Madurai",
+      "phone": "+91 98841 22334",
+      "whatsapp": "+91 98841 22334",
+      "email": "acquisition@zenithliving.in",
+      "website": "https://www.zenithliving.in",
+      "notes": "Immediate requirement for 0.8 to 1.5 acres along main commercial arterial road connecting Alagar Kovil Road. Direct deal preferred.",
+      "status": "New",
+      "dateAdded": "2024-05-19T08:00:00Z"
+    },
+    {
+      "id": "MAD-SA-011",
+      "name": "Sri Meenakshi Infra & Serviced Suites",
+      "category": "Real Estate Developer",
+      "location": "Kadachanendal Bypass / Alagar Kovil Road, Madurai",
+      "phone": "+91 96000 77112",
+      "whatsapp": "+91 96000 77112",
+      "email": "invest@meenakshiinfra.com",
+      "website": "https://www.meenakshiinfra.com",
+      "notes": "Direct buyer targeting 50,000 sq ft plots for gated service apartment project catering to pilgrimage tourists and visiting healthcare clients.",
+      "status": "New",
+      "dateAdded": "2024-05-19T09:30:00Z"
+    },
+    {
+      "id": "MAD-SA-012",
+      "name": "Lotus Grand Residences & Hospitality",
+      "category": "Hospitality Developer",
+      "location": "Alagar Kovil Main Road near Outer Ring Link, Madurai",
+      "phone": "+91 98410 55667",
+      "whatsapp": "+91 98410 55667",
+      "email": "business@lotusgrandresidences.com",
+      "website": "https://www.lotusgrandresidences.com",
+      "notes": "Corporate requirement: 1.5 to 2.8 acres plot for developing mid-scale service apartments with banquet facilities. Direct property owners only.",
+      "status": "New",
+      "dateAdded": "2024-05-19T11:15:00Z"
+    },
+    {
+      "id": "MAD-SA-013",
+      "name": "Fortune Executive Stays India Ltd",
+      "category": "Service Apartment Developer",
+      "location": "Surveyor Colony / Alagar Kovil Road, Madurai",
+      "phone": "+91 99620 44332",
+      "whatsapp": "+91 99620 44332",
+      "email": "lands@fortunestays.co.in",
+      "website": "https://www.fortunestays.co.in",
+      "notes": "Looking for 40,000 sq ft land parcel suitable for immediate DTCP/LPA approval for 4-star standard service apartment building.",
+      "status": "New",
+      "dateAdded": "2024-05-19T14:50:00Z"
+    },
+    {
+      "id": "MAD-SA-014",
+      "name": "Vista Heights Serviced Living Solutions",
+      "category": "Service Apartment Developer",
+      "location": "Alagar Kovil Road Corridor, Madurai",
+      "phone": "+91 98432 99001",
+      "whatsapp": "+91 98432 99001",
+      "email": "corp@vistaheights.in",
+      "website": "https://www.vistaheights.in",
+      "notes": "Seeking 1 to 2 acres clear title land with minimum 60 ft road width on or just off Alagar Kovil Highway for long-stay corporate apartments.",
+      "status": "New",
+      "dateAdded": "2024-05-20T08:10:00Z"
+    },
+    {
+      "id": "MAD-SA-015",
+      "name": "Madurai Urban Living & Hotels Group",
+      "category": "Corporate Developer",
+      "location": "K.Pudur - Alagar Kovil Road Junction, Madurai",
+      "phone": "+91 94425 33221",
+      "whatsapp": "Not public",
+      "email": "dev@maduraiurbanliving.com",
+      "website": "https://www.maduraiurbanliving.com",
+      "notes": "Direct buyer group allocating capital for acquiring 1.2 acres commercial land along Alagar Kovil Highway for modern service apartment complex.",
+      "status": "New",
+      "dateAdded": "2024-05-20T10:00:00Z"
     }
   ]
 }

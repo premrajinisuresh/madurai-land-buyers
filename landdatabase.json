@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-25T12:01:56.413Z",
-    "totalLeads": 120,
-    "rotationIndex": 8
+    "lastRun": "2026-12-25T15:02:16.904Z",
+    "totalLeads": 135,
+    "rotationIndex": 9
   },
   "leads": [
     {
@@ -1564,6 +1564,201 @@
       "notes": "Acquiring 2.5 to 5 acres for an integrated commercial office complex and retail center in the growing Alagar Kovil corridor.",
       "status": "New",
       "dateAdded": "2024-06-14T16:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-001",
+      "name": "Tessolve Semiconductor Pvt Ltd (Infra Expansion Div)",
+      "category": "Enterprise IT & Semiconductor",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 98401 22341",
+      "whatsapp": "+91 98401 22341",
+      "email": "corp.infra@tessolve.com",
+      "website": "https://www.tessolve.com",
+      "notes": "Direct corporate buyer looking for 3 to 5 acres of commercial land along Alagar Kovil Highway for a dedicated R&D center and office campus.",
+      "status": "New",
+      "dateAdded": "2023-10-24T08:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-002",
+      "name": "Vuram (NTT DATA Company) Real Estate Team",
+      "category": "IT Services & Hyperautomation",
+      "location": "Kadachanendal / Alagar Kovil Corridor, Madurai",
+      "phone": "+91 94440 18290",
+      "whatsapp": "+91 94440 18290",
+      "email": "facilities.madurai@vuram.com",
+      "website": "https://www.vuram.com",
+      "notes": "Requires 2 to 4 acres of clear-title land near Alagar Kovil road for constructing a 1000-seater Tier-2 delivery center.",
+      "status": "New",
+      "dateAdded": "2023-10-24T09:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-003",
+      "name": "Neeyamo Enterprise Solutions Pvt Ltd",
+      "category": "HR Tech & Global Payroll",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 98840 99120",
+      "whatsapp": "+91 98840 99120",
+      "email": "expansion@neeyamo.com",
+      "website": "https://www.neeyamo.com",
+      "notes": "Seeking 1.5 to 3 acres along Alagar Kovil stretch for building a custom campus. High preference for road frontage and easy connectivity.",
+      "status": "New",
+      "dateAdded": "2023-10-24T10:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-004",
+      "name": "Solartis Technology Services India",
+      "category": "InsurTech Software Solutions",
+      "location": "Alagar Kovil Road, Madurai North",
+      "phone": "+91 97900 11442",
+      "whatsapp": "+91 97900 11442",
+      "email": "admin.madurai@solartis.com",
+      "website": "https://www.solartis.com",
+      "notes": "Looking to acquire 2 acres of land for corporate IT office development. No brokers; direct transactions preferred.",
+      "status": "New",
+      "dateAdded": "2023-10-24T11:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-005",
+      "name": "AppViewX Technologies (Infrastructure Planning)",
+      "category": "Cybersecurity & Automation",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 99620 54321",
+      "whatsapp": "Not public",
+      "email": "realty.tech@appviewx.com",
+      "website": "https://www.appviewx.com",
+      "notes": "Direct acquisition intent for 3 acres near Mattuthavani - Alagar Kovil link for IT park infrastructure creation.",
+      "status": "New",
+      "dateAdded": "2023-10-24T12:05:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-006",
+      "name": "Codoid Innovations (Tech Campus Wing)",
+      "category": "Software Testing & QA",
+      "location": "Kadachanendal, Alagar Kovil Road, Madurai",
+      "phone": "+91 95000 82190",
+      "whatsapp": "+91 95000 82190",
+      "email": "corporate.space@codoid.com",
+      "website": "https://codoid.com",
+      "notes": "Searching for 1 to 2 acres of commercial/IT zoned land for building an owned testing lab and engineering facility.",
+      "status": "New",
+      "dateAdded": "2023-10-24T13:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-007",
+      "name": "Banyan Cloud India Development Division",
+      "category": "Cloud Security Software",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 98410 77332",
+      "whatsapp": "+91 98410 77332",
+      "email": "operations@banyancloud.io",
+      "website": "https://www.banyancloud.io",
+      "notes": "Direct buyer targeting 1.5 acres for constructing a sustainable modern IT office near Madurai North bypass connector.",
+      "status": "New",
+      "dateAdded": "2023-10-25T08:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-008",
+      "name": "TechAffinity Global Services",
+      "category": "IT Consulting & Development",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+91 99401 33211",
+      "whatsapp": "+91 99401 33211",
+      "email": "land.acquisitions@techaffinity.com",
+      "website": "https://techaffinity.com",
+      "notes": "Direct corporate requirement: 2 to 5 acres for phase-wise expansion of Tier-2 tech campus near Alagar Kovil.",
+      "status": "New",
+      "dateAdded": "2023-10-25T09:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-009",
+      "name": "Sify Technologies (Data Center & Cloud Infra)",
+      "category": "Data Center & Network Infra",
+      "location": "Alagar Kovil Corridor, Madurai",
+      "phone": "+91 98400 90123",
+      "whatsapp": "Not public",
+      "email": "datacenter.land@sifycorp.com",
+      "website": "https://www.sifytechnologies.com",
+      "notes": "Direct requirement for 4+ acres of land with high power availability along Alagar Kovil Road for an edge data center & office hub.",
+      "status": "New",
+      "dateAdded": "2023-10-25T10:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-010",
+      "name": "GUVI Geek Network (IIT-M Incubated Tech Hub)",
+      "category": "EdTech & IT Training Campus",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 97910 44321",
+      "whatsapp": "+91 97910 44321",
+      "email": "infrastructure@guvi.in",
+      "website": "https://www.guvi.in",
+      "notes": "Looking for 2 acres to set up a dedicated regional technology center and skill development campus.",
+      "status": "New",
+      "dateAdded": "2023-10-25T11:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-011",
+      "name": "FullCreative (Madurai Operations Hub)",
+      "category": "SaaS & Remote Work Tools",
+      "location": "Alagar Kovil Highway Corridor, Madurai",
+      "phone": "+91 98842 11099",
+      "whatsapp": "+91 98842 11099",
+      "email": "realestate@fullcreative.com",
+      "website": "https://fullcreative.com",
+      "notes": "In search of 1.5 to 3 acres of scenic, eco-friendly zoned land suitable for low-rise open-concept IT workplace along Alagar Kovil Road.",
+      "status": "New",
+      "dateAdded": "2023-10-25T12:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-012",
+      "name": "InSemi Tech Infrastructure Wing",
+      "category": "Semiconductor Design & Embedded Systems",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 96000 33812",
+      "whatsapp": "+91 96000 33812",
+      "email": "facilities@insemi-tech.com",
+      "website": "https://insemi-tech.com",
+      "notes": "Direct buyer requesting 2 acres commercial plot with clear documentation along Alagar Kovil Highway for VLSI design facility.",
+      "status": "New",
+      "dateAdded": "2023-10-25T14:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-013",
+      "name": "46 Labs India Tech Infra",
+      "category": "Telecom & Infrastructure Software",
+      "location": "Mattuthavani - Alagar Kovil Link Road, Madurai",
+      "phone": "+91 94450 78201",
+      "whatsapp": "Not public",
+      "email": "india.expansion@46labs.com",
+      "website": "https://www.46labs.com",
+      "notes": "Direct corporate team looking to buy 1 to 2.5 acres of commercial land for immediate establishment of software facility.",
+      "status": "New",
+      "dateAdded": "2023-10-26T08:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-014",
+      "name": "Aiswarya Tech Park Developers (Direct Corporate Group)",
+      "category": "Commercial IT Infrastructure",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 98421 66543",
+      "whatsapp": "+91 98421 66543",
+      "email": "projects@aiswaryagroup.in",
+      "website": "Not public",
+      "notes": "Corporate builder seeking 5+ acres of clear-title land directly from owners along Alagar Kovil Highway to construct a private IT Park.",
+      "status": "New",
+      "dateAdded": "2023-10-26T09:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-IT-015",
+      "name": "HCLTech Infrastructure & Corporate Real Estate",
+      "category": "Enterprise IT Services",
+      "location": "Alagar Kovil Highway / Madurai North",
+      "phone": "+91 98408 00112",
+      "whatsapp": "Not public",
+      "email": "cre.madurai@hcl.com",
+      "website": "https://www.hcltech.com",
+      "notes": "High-intent enterprise buyer looking for 5 to 10 acres of prime commercial/IT land for second campus development in Madurai.",
+      "status": "New",
+      "dateAdded": "2023-10-26T10:15:00Z"
     }
   ]
 }

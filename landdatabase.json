@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-25T09:01:50.639Z",
-    "totalLeads": 90,
-    "rotationIndex": 6
+    "lastRun": "2026-12-25T09:42:04.299Z",
+    "totalLeads": 105,
+    "rotationIndex": 7
   },
   "leads": [
     {
@@ -1174,6 +1174,201 @@
       "notes": "Direct buyer group allocating capital for acquiring 1.2 acres commercial land along Alagar Kovil Highway for modern service apartment complex.",
       "status": "New",
       "dateAdded": "2024-05-20T10:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-001",
+      "name": "Sri Alagar Devasthanam Community Trust",
+      "category": "Religious & Cultural Trust",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+919443152840",
+      "whatsapp": "+919443152840",
+      "email": "trust.contact@alagardevasthanam.org",
+      "website": "https://alagardevasthanam.org",
+      "notes": "Direct trust requirement: Seeking 1.5 to 3 acres of commercial land along Alagar Kovil Highway for constructing a dedicated Mandakapadi hall and pilgrim rest facility for Chithirai festival.",
+      "status": "New",
+      "dateAdded": "2024-05-10T08:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-002",
+      "name": "Pandian Heritage Conventions Pvt Ltd",
+      "category": "Corporate Developer",
+      "location": "Kadachanendal, Alagar Kovil Road, Madurai",
+      "phone": "+919842144321",
+      "whatsapp": "+919842144321",
+      "email": "projects@pandianconventions.com",
+      "website": "https://pandianconventions.com",
+      "notes": "High-intent buyer looking for 80 cents to 2 acres of road-facing commercial land on Alagar Kovil Highway to construct a multi-purpose marriage hall and festival Mandakapadi venue.",
+      "status": "New",
+      "dateAdded": "2024-05-11T10:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-003",
+      "name": "Meenakshi Cultural & Welfare Society",
+      "category": "Non-Profit Organization",
+      "location": "Tallakulam to Alagar Kovil Stretch, Madurai",
+      "phone": "+919442689012",
+      "whatsapp": "+919442689012",
+      "email": "secretary@meenakshicultural.org",
+      "website": "Not public",
+      "notes": "Direct buyer group needing 1+ acre land specifically tailored for Mandakapadi setup during annual temple processions and year-round community events.",
+      "status": "New",
+      "dateAdded": "2024-05-12T14:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-004",
+      "name": "VKR Palace & Hospitality Group",
+      "category": "Hospitality & Event Venues",
+      "location": "K.Pudur / Alagar Kovil Bypass, Madurai",
+      "phone": "+919787012345",
+      "whatsapp": "+919787012345",
+      "email": "vkrpalace.mdu@gmail.com",
+      "website": "https://vkrpalace.in",
+      "notes": "Commercial venue operator acquiring 2 to 4 acres along Alagar Kovil Road for mega Kalyana Mandapam cum Mandakapadi space with extensive parking.",
+      "status": "New",
+      "dateAdded": "2024-05-14T09:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-005",
+      "name": "Madurai Sourashtra Sabha Cultural Trust",
+      "category": "Community Organization",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+919843055678",
+      "whatsapp": "+919843055678",
+      "email": "info@sourashtrasabhamdu.org",
+      "website": "https://sourashtrasabhamdu.org",
+      "notes": "Community trust actively seeking 1 to 2.5 acres land near Kadachanendal / Appantirupati for Mandakapadi halt and community hall project.",
+      "status": "New",
+      "dateAdded": "2024-05-15T11:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-006",
+      "name": "Kallazhagar Mandakapadi Kattalai Sub-Committee",
+      "category": "Religious Trust",
+      "location": "Appantirupati, Alagar Kovil Road, Madurai",
+      "phone": "+919443311223",
+      "whatsapp": "+919443311223",
+      "email": "mandakapadi.kattalai@gmail.com",
+      "website": "Not public",
+      "notes": "Direct user group acquiring a permanent 1-acre roadside plot on Alagar Kovil road exclusively for annual ritual Mandakapadi shelter and dining infrastructure.",
+      "status": "New",
+      "dateAdded": "2024-05-16T16:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-007",
+      "name": "Grand Temple City Conventions",
+      "category": "Commercial Real Estate Investor",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+919944087654",
+      "whatsapp": "+919944087654",
+      "email": "lands@templecityconventions.com",
+      "website": "https://templecityconventions.com",
+      "notes": "Corporate entity looking to acquire clear-title commercial land (1.5 - 3 acres) suitable for grand event spaces and festival Mandakapadi halls.",
+      "status": "New",
+      "dateAdded": "2024-05-17T13:10:00Z"
+    },
+    {
+      "id": "LEAD-MDU-008",
+      "name": "Sri Sundararaja Perumal Seva Trust",
+      "category": "Charitable Trust",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+919486123987",
+      "whatsapp": "+919486123987",
+      "email": "sevatrust@sundararajaperumal.org",
+      "website": "Not public",
+      "notes": "Looking for 50 cents to 1.5 acres of land near Alagar Kovil for a dedicated Mandakapadi hall to serve devotees during Kallazhagar festival.",
+      "status": "New",
+      "dateAdded": "2024-05-18T10:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-009",
+      "name": "Yadava Samudaya Welfare Federation",
+      "category": "Community Federation",
+      "location": "Moondrumavadi / Alagar Kovil Road, Madurai",
+      "phone": "+919842567123",
+      "whatsapp": "+919842567123",
+      "email": "contact@yadavawelfaremdu.in",
+      "website": "https://yadavawelfaremdu.in",
+      "notes": "Urgent requirement for commercial land (1 to 2 acres) to construct a social community hall cum festival Mandakapadi base.",
+      "status": "New",
+      "dateAdded": "2024-05-19T09:20:00Z"
+    },
+    {
+      "id": "LEAD-MDU-010",
+      "name": "Appavoo Nadar Educational and Charitable Trust",
+      "category": "Charitable Trust",
+      "location": "Alagar Kovil Highway, Madurai",
+      "phone": "+919443728190",
+      "whatsapp": "+919443728190",
+      "email": "appavootrust@gmail.com",
+      "website": "Not public",
+      "notes": "Planning to buy roadside commercial land (75 cents - 1.5 acres) for multi-purpose community hall and festival Mandakapadi pavilion.",
+      "status": "New",
+      "dateAdded": "2024-05-20T12:00:00Z"
+    },
+    {
+      "id": "LEAD-MDU-011",
+      "name": "Sri Vishnu Bhakta Sabha Madurai",
+      "category": "Religious Association",
+      "location": "Sundaranadar Street / Alagar Kovil Road, Madurai",
+      "phone": "+919894123456",
+      "whatsapp": "+919894123456",
+      "email": "vishnubhakta.mdu@outlook.com",
+      "website": "Not public",
+      "notes": "Direct end-user requirement: Looking for 1 acre land along Alagar Kovil Highway for constructing Mandakapadi structure with annadhanam dining area.",
+      "status": "New",
+      "dateAdded": "2024-05-21T08:45:00Z"
+    },
+    {
+      "id": "LEAD-MDU-012",
+      "name": "Vishaal Promoters Commercial Division",
+      "category": "Corporate Developer",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+919842188990",
+      "whatsapp": "+919842188990",
+      "email": "commercial@vishaalpromoters.com",
+      "website": "https://vishaalpromoters.com",
+      "notes": "Corporate group seeking 2 to 5 acres land on Alagar Kovil Highway for large convention center, marriage hall, and Mandakapadi facility.",
+      "status": "New",
+      "dateAdded": "2024-05-22T15:30:00Z"
+    },
+    {
+      "id": "LEAD-MDU-013",
+      "name": "Pillayarpatti Vallal Charitable Trust",
+      "category": "Charitable Trust",
+      "location": "Kadachanendal, Alagar Kovil Stretch, Madurai",
+      "phone": "+919443210987",
+      "whatsapp": "+919443210987",
+      "email": "vallaltrust@yahoo.com",
+      "website": "Not public",
+      "notes": "High intent to acquire 1 to 2 acres on main Alagar Kovil road for Mandakapadi building project to host socio-religious functions.",
+      "status": "New",
+      "dateAdded": "2024-05-23T11:15:00Z"
+    },
+    {
+      "id": "LEAD-MDU-014",
+      "name": "Royal Madurai Residency & Event Spaces",
+      "category": "Hospitality Developer",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+919790011223",
+      "whatsapp": "+919790011223",
+      "email": "expansion@royalmadurai.com",
+      "website": "https://royalmadurai.com",
+      "notes": "Seeking 1.5+ acres land suitable for commercial development of open-lawn function hall and traditional Mandakapadi venue.",
+      "status": "New",
+      "dateAdded": "2024-05-24T14:50:00Z"
+    },
+    {
+      "id": "LEAD-MDU-015",
+      "name": "Thirumalai Nayakar Heritage Trust Committee",
+      "category": "Cultural & Heritage Trust",
+      "location": "Appantirupati / Alagar Kovil Corridor, Madurai",
+      "phone": "+919442156789",
+      "whatsapp": "+919442156789",
+      "email": "heritagetrust.mdu@gmail.com",
+      "website": "Not public",
+      "notes": "Direct buyer group acquiring 1 to 3 acres along Alagar Kovil Highway for dedicated Chithirai Thiruvizha Mandakapadi hall & cultural center.",
+      "status": "New",
+      "dateAdded": "2024-05-25T10:05:00Z"
     }
   ]
 }

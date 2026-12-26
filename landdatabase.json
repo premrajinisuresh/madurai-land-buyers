@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-26T12:01:59.187Z",
-    "totalLeads": 270,
-    "rotationIndex": 18
+    "lastRun": "2026-12-26T15:09:37.274Z",
+    "totalLeads": 285,
+    "rotationIndex": 19
   },
   "leads": [
     {
@@ -3514,6 +3514,201 @@
       "notes": "Direct buyer searching for 1 to 1.8 acres commercial corner plot for 3-star boutique hotel and fine dining.",
       "status": "New",
       "dateAdded": "2024-05-10T14:10:00Z"
+    },
+    {
+      "id": "LAD-MDU-001",
+      "name": "Heritage Escapes South India Pvt Ltd",
+      "category": "Boutique Hospitality Group",
+      "location": "Chennai / Madurai Corridor",
+      "phone": "+91 98400 12890",
+      "whatsapp": "+91 98400 12890",
+      "email": "acquisitions@heritageescapes.in",
+      "website": "www.heritageescapes.in",
+      "notes": "Looking for 4 to 8 acres of clear-title commercial land along Alagar Kovil Main Road (Appanthirupathi to Foothills) for a 4-star cultural eco-resort. Direct purchase.",
+      "status": "New",
+      "dateAdded": "2025-05-12T09:15:00Z"
+    },
+    {
+      "id": "LAD-MDU-002",
+      "name": "Vanam Eco-Resorts & Wellness",
+      "category": "Eco-Hospitality Chain",
+      "location": "Coimbatore, Tamil Nadu",
+      "phone": "+91 94431 67201",
+      "whatsapp": "+91 94431 67201",
+      "email": "land@vanamresorts.com",
+      "website": "www.vanamresorts.com",
+      "notes": "Seeking 5+ acres of quiet land near Sirumalai / Alagar Kovil foothills zone for an organic wellness retreat with spa facilities. Requires good groundwater source.",
+      "status": "New",
+      "dateAdded": "2025-05-13T11:30:00Z"
+    },
+    {
+      "id": "LAD-MDU-003",
+      "name": "Madurai Temple Town Hospitality LLP",
+      "category": "Regional Commercial Developer",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 98421 55432",
+      "whatsapp": "+91 98421 55432",
+      "email": "projects@mduhospitality.com",
+      "website": "Not public",
+      "notes": "Direct acquisition intent for 3-5 acres frontage land on Alagar Kovil Highway near Kadachanendal or Appanthirupathi for luxury destination wedding resort.",
+      "status": "New",
+      "dateAdded": "2025-05-14T08:45:00Z"
+    },
+    {
+      "id": "LAD-MDU-004",
+      "name": "Siddhi Divine Retreats India",
+      "category": "Spiritual & Wellness Resort Operator",
+      "location": "Bengaluru, Karnataka",
+      "phone": "+91 99001 88472",
+      "whatsapp": "+91 99001 88472",
+      "email": "expansion@siddhiretreats.org",
+      "website": "www.siddhiretreats.org",
+      "notes": "Urgent requirement for 6 to 10 acres off Alagar Kovil Road facing hill view. Planning yoga retreat and luxury cottage facility.",
+      "status": "New",
+      "dateAdded": "2025-05-14T14:20:00Z"
+    },
+    {
+      "id": "LAD-MDU-005",
+      "name": "GreenValley Eco Leisure Parks",
+      "category": "Leisure & Resort Developer",
+      "location": "Trichy, Tamil Nadu",
+      "phone": "+91 97890 33110",
+      "whatsapp": "+91 97890 33110",
+      "email": "development@greenvalleyleisure.in",
+      "website": "www.greenvalleyleisure.in",
+      "notes": "Targeting 5-12 acres suitable for eco-park cum family resort along SH-72 / Alagar Kovil Road. Commercial zoning preferred.",
+      "status": "New",
+      "dateAdded": "2025-05-15T10:00:00Z"
+    },
+    {
+      "id": "LAD-MDU-006",
+      "name": "Ananda South Wellness Spa & Resorts",
+      "category": "Luxury Spa & Hospitality Chain",
+      "location": "Kochi, Kerala",
+      "phone": "+91 98950 44299",
+      "whatsapp": "+91 98950 44299",
+      "email": "landbank@anandasouth.in",
+      "website": "www.anandasouth.in",
+      "notes": "Needs 4 to 7 acres quiet scenic plot near Alagar Kovil Temple bypass corridor. High intent to construct high-end Ayurvedic resort.",
+      "status": "New",
+      "dateAdded": "2025-05-15T16:10:00Z"
+    },
+    {
+      "id": "LAD-MDU-007",
+      "name": "Chola Heritage Hotels & Leisure Syndicate",
+      "category": "Corporate Land Buyer / Hotelier",
+      "location": "Tanjore / Madurai",
+      "phone": "+91 94422 99182",
+      "whatsapp": "+91 94422 99182",
+      "email": "investments@cholaheritagehotels.com",
+      "website": "www.cholaheritagehotels.com",
+      "notes": "Budget allocated for 5 acres direct purchase on main highway stretch towards Alagar Kovil for heritage resort and convention lawn.",
+      "status": "New",
+      "dateAdded": "2025-05-16T09:00:00Z"
+    },
+    {
+      "id": "LAD-MDU-008",
+      "name": "Kovai Royal Club & Country Resorts",
+      "category": "Private Club & Resort Chain",
+      "location": "Coimbatore, Tamil Nadu",
+      "phone": "+91 98430 77123",
+      "whatsapp": "+91 98430 77123",
+      "email": "expansion@kovairoyalclub.com",
+      "website": "www.kovairoyalclub.com",
+      "notes": "Looking for 8-15 acres contiguous land along Madurai North - Alagar Kovil route for country club resort with swimming pool and sports facilities.",
+      "status": "New",
+      "dateAdded": "2025-05-16T12:40:00Z"
+    },
+    {
+      "id": "LAD-MDU-009",
+      "name": "Pandyan Kingdom Eco-Villas & Stays",
+      "category": "Boutique Resort Operator",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 98421 11904",
+      "whatsapp": "+91 98421 11904",
+      "email": "director@pandyanecostays.in",
+      "website": "Not public",
+      "notes": "Direct requirement for 2 to 4 acres near Appanthirupathi / Sundararajanpatti road for eco-villa resort concept.",
+      "status": "New",
+      "dateAdded": "2025-05-17T07:50:00Z"
+    },
+    {
+      "id": "LAD-MDU-010",
+      "name": "Sangam Destination Weddings & Resorts",
+      "category": "Hospitality & Event Venues Group",
+      "location": "Chennai, Tamil Nadu",
+      "phone": "+91 98410 65432",
+      "whatsapp": "+91 98410 65432",
+      "email": "venues@sangamweddings.in",
+      "website": "www.sangamweddings.in",
+      "notes": "Looking for 4 to 6 acres main road frontage land on Alagar Kovil stretch to build resort-cum-banquet destination. Single ownership required.",
+      "status": "New",
+      "dateAdded": "2025-05-17T11:15:00Z"
+    },
+    {
+      "id": "LAD-MDU-011",
+      "name": "Western Ghats Foothills Leisure Parks Pvt Ltd",
+      "category": "Hospitality Infrastructure",
+      "location": "Tirunelveli, Tamil Nadu",
+      "phone": "+91 94433 12099",
+      "whatsapp": "+91 94433 12099",
+      "email": "info@foothillsleisure.com",
+      "website": "www.foothillsleisure.com",
+      "notes": "Seeking 6+ acres land near Alagar Kovil scenic hill slopes for adventure-cum-leisure resort project. Clear title mandatory.",
+      "status": "New",
+      "dateAdded": "2025-05-17T14:30:00Z"
+    },
+    {
+      "id": "LAD-MDU-012",
+      "name": "Apex South Land Holdings (Hospitality Div.)",
+      "category": "Institutional Real Estate Buyer",
+      "location": "Bengaluru, Karnataka",
+      "phone": "+91 80 4123 9900",
+      "whatsapp": "+91 99020 44100",
+      "email": "landacquisitions@apexsouth.co.in",
+      "website": "www.apexsouth.co.in",
+      "notes": "Mandate to acquire 5-10 acres land on Alagar Kovil Road corridor for a joint-venture or outright luxury resort development.",
+      "status": "New",
+      "dateAdded": "2025-05-18T09:20:00Z"
+    },
+    {
+      "id": "LAD-MDU-013",
+      "name": "Dravidian Nature Stay & Retreat Ventures",
+      "category": "Eco-Tourism Enterprise",
+      "location": "Madurai / Pondicherry",
+      "phone": "+91 97900 88214",
+      "whatsapp": "+91 97900 88214",
+      "email": "contact@dravidianstays.com",
+      "website": "www.dravidianstays.com",
+      "notes": "Looking for 3 to 5 acres peaceful green plot within 3 km of Alagar Kovil temple town for pilgrim-cum-wellness resort.",
+      "status": "New",
+      "dateAdded": "2025-05-18T10:45:00Z"
+    },
+    {
+      "id": "LAD-MDU-014",
+      "name": "Meenakshi Grand Destination Resorts",
+      "category": "Hotel & Resort Operator",
+      "location": "Madurai, Tamil Nadu",
+      "phone": "+91 98428 33001",
+      "whatsapp": "+91 98428 33001",
+      "email": "md@meenakshigrandresorts.in",
+      "website": "Not public",
+      "notes": "High priority requirement for 4-8 acres plot on or just off Alagar Kovil Main Road. Prepared to initiate immediate due diligence.",
+      "status": "New",
+      "dateAdded": "2025-05-18T13:00:00Z"
+    },
+    {
+      "id": "LAD-MDU-015",
+      "name": "Aazhi Sustainable Resort Developers",
+      "category": "Sustainable Hospitality Group",
+      "location": "Chennai, Tamil Nadu",
+      "phone": "+91 98402 77890",
+      "whatsapp": "+91 98402 77890",
+      "email": "projects@aazhieco.com",
+      "website": "www.aazhieco.com",
+      "notes": "Targeting 6-10 acres for a net-zero carbon eco-resort along Alagar Kovil foothill green belt. Prefers agricultural converted or easy-convert commercial land.",
+      "status": "New",
+      "dateAdded": "2025-05-18T15:10:00Z"
     }
   ]
 }

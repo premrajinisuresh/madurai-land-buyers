@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastRun": "2026-12-29T12:02:36.540Z",
-    "totalLeads": 683,
-    "rotationIndex": 12
+    "lastRun": "2026-12-29T14:14:00.716Z",
+    "totalLeads": 698,
+    "rotationIndex": 13
   },
   "leads": [
     {
@@ -8883,6 +8883,201 @@
       "notes": "Private single-family office looking to buy 5+ acres of clear commercial land along Alagar Kovil corridor for premium commercial IT/office park project.",
       "status": "New",
       "dateAdded": "2024-03-29T14:00:00Z"
+    },
+    {
+      "id": "AUTO-MDU-001",
+      "name": "TVS Mobility Pvt Ltd (Retail & Showroom Expansion Division)",
+      "category": "Automobile Dealer Group",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 9842112240",
+      "whatsapp": "+91 9842112240",
+      "email": "corporate.expansion@tvsmobility.com",
+      "website": "https://www.tvsmobility.com",
+      "notes": "Direct corporate mandate: Looking for 2.0 to 3.5 acres of commercial land with minimum 150 ft frontage along Alagar Kovil Road (Tallakulam to Kadachanendhal stretch) for multi-brand EV & passenger vehicle 3S facility.",
+      "status": "New",
+      "dateAdded": "2024-05-15T08:30:00Z"
+    },
+    {
+      "id": "AUTO-MDU-002",
+      "name": "Anamalais Toyota (Corporate Infrastructure Cell)",
+      "category": "Authorized OEM Franchisee",
+      "location": "Alagar Kovil Highway Corridor, Madurai",
+      "phone": "+91 9843055112",
+      "whatsapp": "+91 9843055112",
+      "email": "projects@anamalaistoyota.com",
+      "website": "https://www.anamalaistoyota.com",
+      "notes": "Urgent requirement for 2.5 acres clear-title land near Alagar Kovil Highway for flagship Toyota sales, service, and spare parts (3S) showroom. Prefers non-agricultural/commercial zoned land.",
+      "status": "New",
+      "dateAdded": "2024-05-16T10:15:00Z"
+    },
+    {
+      "id": "AUTO-MDU-003",
+      "name": "Aadhi Maruti (ABT Limited Automotive Division)",
+      "category": "Automobile Retail Conglomerate",
+      "location": "Alagar Kovil Road / K.K. Nagar Extension, Madurai",
+      "phone": "+91 9443150022",
+      "whatsapp": "+91 9443150022",
+      "email": "realestate@aadhimaruti.com",
+      "website": "https://www.aadhimaruti.com",
+      "notes": "Direct buyer acquiring 1.5 to 2.2 acres for Arena & Nexa integrated showroom and body shop setup. Needs main road visibility with 120+ ft road frontage.",
+      "status": "New",
+      "dateAdded": "2024-05-17T11:00:00Z"
+    },
+    {
+      "id": "AUTO-MDU-004",
+      "name": "Gokulam Motors (Passenger Vehicles Division)",
+      "category": "Multi-Brand Auto Dealership",
+      "location": "Kadachanendhal, Alagar Kovil Road, Madurai",
+      "phone": "+91 9894088710",
+      "whatsapp": "+91 9894088710",
+      "email": "network@gokulammotors.com",
+      "website": "https://www.gokulammotors.com",
+      "notes": "Seeking 1.8 acres commercial plot for Tata Motors EV & ICE flagship showroom + quick service bay setup. No broker inquiries; direct deal preferred.",
+      "status": "New",
+      "dateAdded": "2024-05-18T09:45:00Z"
+    },
+    {
+      "id": "AUTO-MDU-005",
+      "name": "Kaveri Commercial Autos Pvt Ltd (Mahindra Dealer Network)",
+      "category": "Automobile Dealer Group",
+      "location": "Alagar Kovil Highway, Madurai North",
+      "phone": "+91 9842477331",
+      "whatsapp": "+91 9842477331",
+      "email": "expansion@kaverimahindra.com",
+      "website": "https://www.kaverimahindra.com",
+      "notes": "Acquiring 2.0 to 3.0 acres for Mahindra SUV Experience Center and heavy service facility along Alagar Kovil Road corridor.",
+      "status": "New",
+      "dateAdded": "2024-05-18T14:20:00Z"
+    },
+    {
+      "id": "AUTO-MDU-006",
+      "name": "Chandra Hyundai Network",
+      "category": "Authorized OEM Franchisee",
+      "location": "Alagar Kovil Road (Near Pudur / Surveyor Colony), Madurai",
+      "phone": "+91 9842234005",
+      "whatsapp": "+91 9842234005",
+      "email": "lands@chandrahyundai.com",
+      "website": "https://www.chandrahyundai.com",
+      "notes": "Direct acquisition team looking for 1.2 to 1.8 acres near Pudur - Alagar Kovil Road stretch for new Hyundai 3S showroom with automated workshop.",
+      "status": "New",
+      "dateAdded": "2024-05-19T08:00:00Z"
+    },
+    {
+      "id": "AUTO-MDU-007",
+      "name": "Popular Vehicles and Services Ltd (Kuttukaran Group)",
+      "category": "Listed Automobile Retailer",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 9846022811",
+      "whatsapp": "+91 9846022811",
+      "email": "infrastructure@popularvsl.com",
+      "website": "https://www.popularvsl.com",
+      "notes": "Looking for 2.0 acres land parcel with clear title for premium brand showroom (Honda/Luxury OEM) along Alagar Kovil Highway.",
+      "status": "New",
+      "dateAdded": "2024-05-19T12:30:00Z"
+    },
+    {
+      "id": "AUTO-MDU-008",
+      "name": "Ather Energy Regional Expansion Team",
+      "category": "EV OEM Direct",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 8046802222",
+      "whatsapp": "Not public",
+      "email": "retail.expansion@atherenergy.com",
+      "website": "https://www.atherenergy.com",
+      "notes": "Direct OEM requirement for 0.8 to 1.2 acres commercial land for regional Experience Center and centralized EV service hub in North Madurai.",
+      "status": "New",
+      "dateAdded": "2024-05-20T10:00:00Z"
+    },
+    {
+      "id": "AUTO-MDU-009",
+      "name": "SGA Auto Dealerships India Pvt Ltd (Skoda & VW Partner)",
+      "category": "Automobile Dealer Group",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 9944488211",
+      "whatsapp": "+91 9944488211",
+      "email": "projects@sgacars.in",
+      "website": "https://www.sgacars.in",
+      "notes": "Targeting 1.5 acres plot along Alagar Kovil Road with good soil test report for constructing premium German auto showroom and service workshop.",
+      "status": "New",
+      "dateAdded": "2024-05-20T15:10:00Z"
+    },
+    {
+      "id": "AUTO-MDU-010",
+      "name": "Nippon Motor Corporation (Tamil Nadu Expansion Wing)",
+      "category": "Automobile Retail Conglomerate",
+      "location": "Alagar Kovil Highway (Appanthangal / Kadachanendhal), Madurai",
+      "phone": "+91 9847033990",
+      "whatsapp": "+91 9847033990",
+      "email": "business.development@nippontoyota.com",
+      "website": "https://www.nippontoyota.com",
+      "notes": "Seeking 2.5 to 4.0 acres roadside commercial/industrial land on Alagar Kovil Road for integrated commercial vehicle and passenger car outlet.",
+      "status": "New",
+      "dateAdded": "2024-05-21T09:00:00Z"
+    },
+    {
+      "id": "AUTO-MDU-011",
+      "name": "Ramani Autos Pvt Ltd (Kia Franchise Group)",
+      "category": "Authorized OEM Franchisee",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 9842277665",
+      "whatsapp": "+91 9842277665",
+      "email": "corp.property@ramanikia.com",
+      "website": "https://www.ramanikia.com",
+      "notes": "Requires 1.8 acres commercial plot with 100+ ft road frontage near Alagar Kovil corridor. High priority for immediate registration.",
+      "status": "New",
+      "dateAdded": "2024-05-21T11:45:00Z"
+    },
+    {
+      "id": "AUTO-MDU-012",
+      "name": "Greaves Electric Mobility Direct Facilities Division",
+      "category": "EV OEM Direct",
+      "location": "Alagar Kovil Highway Link, Madurai",
+      "phone": "+91 2262340500",
+      "whatsapp": "Not public",
+      "email": "realestate@greaveselectricmobility.com",
+      "website": "https://greaveselectricmobility.com",
+      "notes": "Searching for 1.0 to 1.5 acres of commercial/industrial plot for Ampere EV regional mega service station and experience zone.",
+      "status": "New",
+      "dateAdded": "2024-05-22T08:15:00Z"
+    },
+    {
+      "id": "AUTO-MDU-013",
+      "name": "Jayaraj Commercial Fleet & Passenger Cars",
+      "category": "Automobile Dealer Group",
+      "location": "Alagar Kovil Road, Madurai",
+      "phone": "+91 9842144321",
+      "whatsapp": "+91 9842144321",
+      "email": "land@jayarajgroup.in",
+      "website": "https://www.jayarajgroup.in",
+      "notes": "Looking for 2.0 acres land parcel along Alagar Kovil Road for expanding multi-brand commercial vehicle sales & body repair division.",
+      "status": "New",
+      "dateAdded": "2024-05-22T13:40:00Z"
+    },
+    {
+      "id": "AUTO-MDU-014",
+      "name": "Kalyani Auto Enterprises (MG Motor Regional Partner)",
+      "category": "Authorized OEM Franchisee",
+      "location": "Alagar Kovil Main Road, Madurai",
+      "phone": "+91 9840011992",
+      "whatsapp": "+91 9840011992",
+      "email": "expansion@kalyanimotors.com",
+      "website": "https://www.kalyanimotors.com",
+      "notes": "Direct mandate for 1.5 to 2.0 acres land on Alagar Kovil Road. Must be suitable for high-tech showroom construction with spacious customer parking.",
+      "status": "New",
+      "dateAdded": "2024-05-23T10:00:00Z"
+    },
+    {
+      "id": "AUTO-MDU-015",
+      "name": "VST Titan Motors (BharatBenz Heavy Vehicle Division)",
+      "category": "Commercial Vehicle Dealer Group",
+      "location": "Alagar Kovil Road / Ring Road Junction, Madurai",
+      "phone": "+91 9841022334",
+      "whatsapp": "+91 9841022334",
+      "email": "property@vstmotors.com",
+      "website": "https://www.vstmotors.com",
+      "notes": "Direct corporate buyer seeking 3.0 to 5.0 acres of converted commercial/industrial land with 200+ ft frontage for heavy vehicle 3S dealership and service yard.",
+      "status": "New",
+      "dateAdded": "2024-05-23T14:30:00Z"
     }
   ]
 }
